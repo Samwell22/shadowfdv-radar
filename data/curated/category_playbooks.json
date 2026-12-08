@@ -1,0 +1,371 @@
+{
+  "AI Agents": {
+    "action": "Run the agent on real tasks and pay its fees",
+    "difficulty": "Medium",
+    "risks": [
+      "Agent failure",
+      "Fee spikes"
+    ],
+    "capital_min_usd": 50
+  },
+  "Anchor BTC": {
+    "action": "Deposit into the protocol and use its main feature weekly",
+    "difficulty": "Medium",
+    "risks": [
+      "Smart-contract risk",
+      "Low liquidity"
+    ],
+    "capital_min_usd": 100
+  },
+  "Basis Trading": {
+    "action": "Deposit into the basis vault and hold through funding cycles",
+    "difficulty": "Medium",
+    "risks": [
+      "Negative funding regimes",
+      "Basis blowouts"
+    ],
+    "capital_min_usd": 100
+  },
+  "Bridge": {
+    "action": "Bridge funds through the protocol and use them in its app",
+    "difficulty": "Easy",
+    "risks": [
+      "Bridge exploit risk",
+      "Long finality"
+    ],
+    "capital_min_usd": 50
+  },
+  "CDP": {
+    "action": "Supply and borrow in a loop to build protocol volume",
+    "difficulty": "Medium",
+    "risks": [
+      "Liquidation if collateral ratio falls",
+      "Borrow-rate spikes"
+    ],
+    "capital_min_usd": 100
+  },
+  "CEX": {
+    "action": "Trade spot on the venue with regular volume",
+    "difficulty": "Easy",
+    "risks": [
+      "Custody risk",
+      "Account freezes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Canonical Bridge": {
+    "action": "Bridge funds through the protocol and use them in its app",
+    "difficulty": "Easy",
+    "risks": [
+      "Bridge exploit risk",
+      "Long finality"
+    ],
+    "capital_min_usd": 50
+  },
+  "CeDeFi": {
+    "action": "Deposit into the protocol and use its main feature weekly",
+    "difficulty": "Medium",
+    "risks": [
+      "Smart-contract risk",
+      "Low liquidity"
+    ],
+    "capital_min_usd": 100
+  },
+  "Chain": {
+    "action": "Use the chain for real transactions and hold activity",
+    "difficulty": "Easy",
+    "risks": [
+      "Chain halt risk",
+      "Low adoption"
+    ],
+    "capital_min_usd": 50
+  },
+  "Collateral Markets": {
+    "action": "Supply and borrow in a loop to build protocol volume",
+    "difficulty": "Medium",
+    "risks": [
+      "Liquidation if collateral ratio falls",
+      "Borrow-rate spikes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Crypto Card Issuer": {
+    "action": "Spend through the card on everyday purchases",
+    "difficulty": "Easy",
+    "risks": [
+      "Issuer shutdown",
+      "FX fees"
+    ],
+    "capital_min_usd": 50
+  },
+  "Decentralized BTC": {
+    "action": "Deposit into the protocol and use its main feature weekly",
+    "difficulty": "Medium",
+    "risks": [
+      "Smart-contract risk",
+      "Low liquidity"
+    ],
+    "capital_min_usd": 100
+  },
+  "Derivatives": {
+    "action": "Open small hedged trades to build volume",
+    "difficulty": "Hard",
+    "risks": [
+      "Liquidation",
+      "Funding-rate bleed"
+    ],
+    "capital_min_usd": 150
+  },
+  "Dexs": {
+    "action": "Provide liquidity and route swaps through the pool",
+    "difficulty": "Easy",
+    "risks": [
+      "Impermanent loss",
+      "Low-fee pool dilution"
+    ],
+    "capital_min_usd": 100
+  },
+  "Dual-Token Stablecoin": {
+    "action": "Mint or deposit the stable asset and hold it",
+    "difficulty": "Medium",
+    "risks": [
+      "Depeg risk",
+      "Collateral shortfalls"
+    ],
+    "capital_min_usd": 100
+  },
+  "Farm": {
+    "action": "Deposit into the highest-APY vault and compound rewards",
+    "difficulty": "Easy",
+    "risks": [
+      "Vault strategy changes",
+      "Reward token dumps"
+    ],
+    "capital_min_usd": 50
+  },
+  "Governance Incentives": {
+    "action": "Vote and delegate on governance proposals",
+    "difficulty": "Easy",
+    "risks": [
+      "Low quorum",
+      "Proposal spam"
+    ],
+    "capital_min_usd": 25
+  },
+  "Indexes": {
+    "action": "Provide liquidity and route swaps through the pool",
+    "difficulty": "Easy",
+    "risks": [
+      "Impermanent loss",
+      "Low-fee pool dilution"
+    ],
+    "capital_min_usd": 100
+  },
+  "Insurance": {
+    "action": "Buy cover and keep the policy active",
+    "difficulty": "Medium",
+    "risks": [
+      "Claim denial",
+      "Thin cover liquidity"
+    ],
+    "capital_min_usd": 100
+  },
+  "Interest Rate Derivatives": {
+    "action": "Open small hedged trades to build volume",
+    "difficulty": "Hard",
+    "risks": [
+      "Liquidation",
+      "Funding-rate bleed"
+    ],
+    "capital_min_usd": 150
+  },
+  "Launchpad": {
+    "action": "Complete launch tasks and join allocations",
+    "difficulty": "Medium",
+    "risks": [
+      "Allocation lotteries",
+      "Vesting cliffs"
+    ],
+    "capital_min_usd": 100
+  },
+  "Lending": {
+    "action": "Supply and borrow in a loop to build protocol volume",
+    "difficulty": "Medium",
+    "risks": [
+      "Liquidation if collateral ratio falls",
+      "Borrow-rate spikes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Leveraged Farming": {
+    "action": "Deposit into the highest-APY vault and compound rewards",
+    "difficulty": "Easy",
+    "risks": [
+      "Vault strategy changes",
+      "Reward token dumps"
+    ],
+    "capital_min_usd": 50
+  },
+  "Liquid Restaking": {
+    "action": "Stake the native asset and keep the receipt token",
+    "difficulty": "Easy",
+    "risks": [
+      "Slashing",
+      "Unbonding delays"
+    ],
+    "capital_min_usd": 100
+  },
+  "Liquid Staking": {
+    "action": "Stake the native asset and keep the receipt token",
+    "difficulty": "Easy",
+    "risks": [
+      "Slashing",
+      "Unbonding delays"
+    ],
+    "capital_min_usd": 100
+  },
+  "Liquidity Manager": {
+    "action": "Deposit into a curated vault and hold the shares",
+    "difficulty": "Easy",
+    "risks": [
+      "Curator strategy risk",
+      "Vault fee changes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Onchain Capital Allocator": {
+    "action": "Deposit into a curated vault and hold the shares",
+    "difficulty": "Easy",
+    "risks": [
+      "Curator strategy risk",
+      "Vault fee changes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Options": {
+    "action": "Open small hedged trades to build volume",
+    "difficulty": "Hard",
+    "risks": [
+      "Liquidation",
+      "Funding-rate bleed"
+    ],
+    "capital_min_usd": 150
+  },
+  "Payments": {
+    "action": "Use the rail for real transfers on a recurring schedule",
+    "difficulty": "Easy",
+    "risks": [
+      "Counterparty risk",
+      "Fee changes"
+    ],
+    "capital_min_usd": 50
+  },
+  "Prediction Market": {
+    "action": "Place small market positions across several markets",
+    "difficulty": "Easy",
+    "risks": [
+      "Total loss on wrong side",
+      "Low liquidity"
+    ],
+    "capital_min_usd": 50
+  },
+  "Privacy": {
+    "action": "Use shielded transfers for real payments",
+    "difficulty": "Hard",
+    "risks": [
+      "Regulatory scrutiny",
+      "Anonymity-set risk"
+    ],
+    "capital_min_usd": 100
+  },
+  "RWA": {
+    "action": "Mint the yield-bearing asset and hold it",
+    "difficulty": "Medium",
+    "risks": [
+      "Issuer / custodian risk",
+      "Redemption gates"
+    ],
+    "capital_min_usd": 250
+  },
+  "Restaked BTC": {
+    "action": "Stake the native asset and keep the receipt token",
+    "difficulty": "Easy",
+    "risks": [
+      "Slashing",
+      "Unbonding delays"
+    ],
+    "capital_min_usd": 100
+  },
+  "Restaking": {
+    "action": "Stake the native asset and keep the receipt token",
+    "difficulty": "Easy",
+    "risks": [
+      "Slashing",
+      "Unbonding delays"
+    ],
+    "capital_min_usd": 100
+  },
+  "Risk Curators": {
+    "action": "Deposit into a curated vault and hold the shares",
+    "difficulty": "Easy",
+    "risks": [
+      "Curator strategy risk",
+      "Vault fee changes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Stablecoin Wrapper": {
+    "action": "Mint or deposit the stable asset and hold it",
+    "difficulty": "Medium",
+    "risks": [
+      "Depeg risk",
+      "Collateral shortfalls"
+    ],
+    "capital_min_usd": 100
+  },
+  "Staking Pool": {
+    "action": "Stake the native asset and keep the receipt token",
+    "difficulty": "Easy",
+    "risks": [
+      "Slashing",
+      "Unbonding delays"
+    ],
+    "capital_min_usd": 100
+  },
+  "Synthetics": {
+    "action": "Open small hedged trades to build volume",
+    "difficulty": "Hard",
+    "risks": [
+      "Liquidation",
+      "Funding-rate bleed"
+    ],
+    "capital_min_usd": 150
+  },
+  "Uncollateralized Lending": {
+    "action": "Supply and borrow in a loop to build protocol volume",
+    "difficulty": "Medium",
+    "risks": [
+      "Liquidation if collateral ratio falls",
+      "Borrow-rate spikes"
+    ],
+    "capital_min_usd": 100
+  },
+  "Yield": {
+    "action": "Deposit into the highest-APY vault and compound rewards",
+    "difficulty": "Easy",
+    "risks": [
+      "Vault strategy changes",
+      "Reward token dumps"
+    ],
+    "capital_min_usd": 50
+  },
+  "Yield Aggregator": {
+    "action": "Deposit into the highest-APY vault and compound rewards",
+    "difficulty": "Easy",
+    "risks": [
+      "Vault strategy changes",
+      "Reward token dumps"
+    ],
+    "capital_min_usd": 50
+  }
+}
