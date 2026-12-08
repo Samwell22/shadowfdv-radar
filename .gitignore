@@ -1,0 +1,8 @@
+# Raw DefiLlama downloads (multi-MB, re-fetchable) — never committed.
+prep/
+# Local run outputs
+out/
+out2/
+/tmp/
+# Editor / OS
+.DS_Store
