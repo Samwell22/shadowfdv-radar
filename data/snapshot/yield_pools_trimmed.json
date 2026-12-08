@@ -1,0 +1,746 @@
+{
+  "3f": [
+    {
+      "symbol": "WFALCONX",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 4078953
+    },
+    {
+      "symbol": "WFALCONX",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 1506048
+    },
+    {
+      "symbol": "WFALCONX",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 1149254
+    }
+  ],
+  "agua": [
+    {
+      "symbol": "USDC",
+      "chain": "Ethereum",
+      "apy": 9.86811,
+      "tvlUsd": 9544766
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Monad",
+      "apy": 9.86263,
+      "tvlUsd": 9199038
+    }
+  ],
+  "axis": [
+    {
+      "symbol": "SUSDX",
+      "chain": "Ethereum",
+      "apy": 16.20841,
+      "tvlUsd": 35678877
+    }
+  ],
+  "b14g": [
+    {
+      "symbol": "CORE",
+      "chain": "CORE",
+      "apy": 22.7822,
+      "tvlUsd": 367001
+    }
+  ],
+  "bulk": [
+    {
+      "symbol": "BULKSOL",
+      "chain": "Solana",
+      "apy": 4.84085,
+      "tvlUsd": 1871528
+    }
+  ],
+  "current": [
+    {
+      "symbol": "SVBTC",
+      "chain": "Sui",
+      "apy": 0,
+      "tvlUsd": 12816350
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Sui",
+      "apy": 9.51991,
+      "tvlUsd": 11754201
+    },
+    {
+      "symbol": "HASUI",
+      "chain": "Sui",
+      "apy": 2.03502,
+      "tvlUsd": 4122964
+    }
+  ],
+  "curvance": [
+    {
+      "symbol": "WSRUSD",
+      "chain": "Monad",
+      "apy": 0,
+      "tvlUsd": 44325490
+    },
+    {
+      "symbol": "VUSD",
+      "chain": "Monad",
+      "apy": 0.29303,
+      "tvlUsd": 26148759
+    },
+    {
+      "symbol": "WSRUSD",
+      "chain": "Monad",
+      "apy": 0,
+      "tvlUsd": 21395497
+    }
+  ],
+  "d2-finance": [
+    {
+      "symbol": "HYPE--",
+      "chain": "Arbitrum",
+      "apy": 15.58652,
+      "tvlUsd": 8661898
+    },
+    {
+      "symbol": "D2HYPE",
+      "chain": "Hyperliquid L1",
+      "apy": 0,
+      "tvlUsd": 5340664
+    },
+    {
+      "symbol": "HYPE--",
+      "chain": "Base",
+      "apy": 15.58613,
+      "tvlUsd": 2381009
+    }
+  ],
+  "ember": [
+    {
+      "symbol": "USDC",
+      "chain": "Ethereum",
+      "apy": 7.6837,
+      "tvlUsd": 29768080
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Ethereum",
+      "apy": 10.35083,
+      "tvlUsd": 14491706
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Sui",
+      "apy": 8.76767,
+      "tvlUsd": 9914503
+    }
+  ],
+  "fira": [
+    {
+      "symbol": "UZR",
+      "chain": "Ethereum",
+      "apy": 1.38589,
+      "tvlUsd": 33844056
+    }
+  ],
+  "flux-finance": [
+    {
+      "symbol": "OUSG",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 39532717
+    },
+    {
+      "symbol": "USDT",
+      "chain": "Ethereum",
+      "apy": 4.66479,
+      "tvlUsd": 1625642
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Ethereum",
+      "apy": 4.26294,
+      "tvlUsd": 1339288
+    }
+  ],
+  "fluxion-network": [
+    {
+      "symbol": "USDT0-WETH",
+      "chain": "Mantle",
+      "apy": 15.2138,
+      "tvlUsd": 4831245
+    },
+    {
+      "symbol": "USDT0-KII",
+      "chain": "Mantle",
+      "apy": 288.51155,
+      "tvlUsd": 530381
+    },
+    {
+      "symbol": "USDT0-BSB",
+      "chain": "Mantle",
+      "apy": 5.88972,
+      "tvlUsd": 437045
+    }
+  ],
+  "gami-labs": [
+    {
+      "symbol": "EARNUSDC",
+      "chain": "Stellar",
+      "apy": 10,
+      "tvlUsd": 30070615
+    },
+    {
+      "symbol": "GAMIUSDC",
+      "chain": "Ethereum",
+      "apy": 9.70646,
+      "tvlUsd": 9614534
+    },
+    {
+      "symbol": "GHUSDC",
+      "chain": "Ethereum",
+      "apy": 7.32162,
+      "tvlUsd": 6754640
+    }
+  ],
+  "gauntlet": [
+    {
+      "symbol": "GTUSDA",
+      "chain": "Base",
+      "apy": 5.31036,
+      "tvlUsd": 34639560
+    },
+    {
+      "symbol": "GTUSDA",
+      "chain": "Arbitrum",
+      "apy": 5.40333,
+      "tvlUsd": 1797189
+    },
+    {
+      "symbol": "GTUSDA",
+      "chain": "Ethereum",
+      "apy": 5.38653,
+      "tvlUsd": 1499412
+    }
+  ],
+  "granite": [
+    {
+      "symbol": "USDCX",
+      "chain": "Stacks",
+      "apy": 0.06809,
+      "tvlUsd": 4507685
+    }
+  ],
+  "growihf": [
+    {
+      "symbol": "USDC",
+      "chain": "Hyperliquid L1",
+      "apy": 0,
+      "tvlUsd": 8163517
+    },
+    {
+      "symbol": "USDT",
+      "chain": "Hibachi",
+      "apy": 454.08775,
+      "tvlUsd": 121725
+    }
+  ],
+  "infinifi": [
+    {
+      "symbol": "SIUSD",
+      "chain": "Ethereum",
+      "apy": 6.02148,
+      "tvlUsd": 46263127
+    },
+    {
+      "symbol": "LIUSD-13W",
+      "chain": "Ethereum",
+      "apy": 7.15227,
+      "tvlUsd": 4429094
+    },
+    {
+      "symbol": "SIUSD",
+      "chain": "Monad",
+      "apy": 6.02148,
+      "tvlUsd": 3114709
+    }
+  ],
+  "kava-mint": [
+    {
+      "symbol": "WBTC",
+      "chain": "Kava",
+      "apy": 0,
+      "tvlUsd": 1953550
+    },
+    {
+      "symbol": "KAVA",
+      "chain": "Kava",
+      "apy": 0,
+      "tvlUsd": 1086711
+    },
+    {
+      "symbol": "BUSD",
+      "chain": "Kava",
+      "apy": 0,
+      "tvlUsd": 849431
+    }
+  ],
+  "lagoon": [
+    {
+      "symbol": "ROCK.RETH",
+      "chain": "Ethereum",
+      "apy": 6.26724,
+      "tvlUsd": 11889086
+    },
+    {
+      "symbol": "SYNUSD+",
+      "chain": "Ethereum",
+      "apy": 7.36717,
+      "tvlUsd": 11821351
+    },
+    {
+      "symbol": "GAMIUSDC",
+      "chain": "Ethereum",
+      "apy": 9.13317,
+      "tvlUsd": 9613080
+    }
+  ],
+  "makina": [
+    {
+      "symbol": "USDSHFMK",
+      "chain": "Ethereum",
+      "apy": 4.76631,
+      "tvlUsd": 21205468
+    },
+    {
+      "symbol": "DCM",
+      "chain": "Ethereum",
+      "apy": 4.973,
+      "tvlUsd": 5893914
+    },
+    {
+      "symbol": "DETH",
+      "chain": "Ethereum",
+      "apy": 5.45383,
+      "tvlUsd": 3632811
+    }
+  ],
+  "mezo-earn": [
+    {
+      "symbol": "BTC",
+      "chain": "Mezo",
+      "apy": 2.67799,
+      "tvlUsd": 36714172
+    },
+    {
+      "symbol": "MEZO",
+      "chain": "Mezo",
+      "apy": 35.19036,
+      "tvlUsd": 532339
+    }
+  ],
+  "mezzanine": [
+    {
+      "symbol": "MSHASTRA",
+      "chain": "Ethereum",
+      "apy": 10.6103,
+      "tvlUsd": 5155661
+    },
+    {
+      "symbol": "MJHASTRA",
+      "chain": "Ethereum",
+      "apy": 24.33906,
+      "tvlUsd": 1471534
+    }
+  ],
+  "monolith-market": [
+    {
+      "symbol": "SINV",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 668684
+    },
+    {
+      "symbol": "SINVUSD",
+      "chain": "Ethereum",
+      "apy": 6.62136,
+      "tvlUsd": 271662
+    }
+  ],
+  "neutral-trade": [
+    {
+      "symbol": "USDC",
+      "chain": "Solana",
+      "apy": 0,
+      "tvlUsd": 3607083
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Solana",
+      "apy": 13.38539,
+      "tvlUsd": 1878116
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Solana",
+      "apy": 0.75206,
+      "tvlUsd": 1580604
+    }
+  ],
+  "onre": [
+    {
+      "symbol": "ONYC",
+      "chain": "Solana",
+      "apy": 11.02,
+      "tvlUsd": 247055777
+    }
+  ],
+  "opentrade": [
+    {
+      "symbol": "USDC",
+      "chain": "Avalanche",
+      "apy": 10.70118,
+      "tvlUsd": 36423029
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Plume Mainnet",
+      "apy": 7.58059,
+      "tvlUsd": 31076708
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Avalanche",
+      "apy": 5.93437,
+      "tvlUsd": 23494781
+    }
+  ],
+  "origami-finance": [
+    {
+      "symbol": "HOHM",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 15616398
+    },
+    {
+      "symbol": "SKY-",
+      "chain": "Ethereum",
+      "apy": 24.601,
+      "tvlUsd": 2235800
+    },
+    {
+      "symbol": "OPAL-SUSDE-MERKL-B",
+      "chain": "Ethereum",
+      "apy": 14.05159,
+      "tvlUsd": 502439
+    }
+  ],
+  "plume-vaults": [
+    {
+      "symbol": "NOPAL",
+      "chain": "BSC",
+      "apy": 9.76875,
+      "tvlUsd": 80255829
+    },
+    {
+      "symbol": "NOPAL",
+      "chain": "Ethereum",
+      "apy": 9.76875,
+      "tvlUsd": 36924574
+    },
+    {
+      "symbol": "NOPAL",
+      "chain": "Solana",
+      "apy": 9.76875,
+      "tvlUsd": 28032030
+    }
+  ],
+  "project-0": [
+    {
+      "symbol": "JITOSOL",
+      "chain": "Solana",
+      "apy": 0.02915,
+      "tvlUsd": 4207176
+    },
+    {
+      "symbol": "BSOL",
+      "chain": "Solana",
+      "apy": 0.02729,
+      "tvlUsd": 2864331
+    },
+    {
+      "symbol": "MSOL",
+      "chain": "Solana",
+      "apy": 0.14154,
+      "tvlUsd": 2406220
+    }
+  ],
+  "project-x": [
+    {
+      "symbol": "WHYPE-USDC",
+      "chain": "Hyperliquid L1",
+      "apy": 91.90931,
+      "tvlUsd": 13114561
+    },
+    {
+      "symbol": "WHYPE-USDC",
+      "chain": "Hyperliquid L1",
+      "apy": 88.26444,
+      "tvlUsd": 5194114
+    },
+    {
+      "symbol": "WHYPE-UBTC",
+      "chain": "Hyperliquid L1",
+      "apy": 57.71571,
+      "tvlUsd": 4669669
+    }
+  ],
+  "r25": [
+    {
+      "symbol": "RCUSDP",
+      "chain": "Sui",
+      "apy": 8.33014,
+      "tvlUsd": 8215907
+    }
+  ],
+  "risex": [
+    {
+      "symbol": "USDC.E",
+      "chain": "RISE",
+      "apy": 91.47268,
+      "tvlUsd": 5045573
+    }
+  ],
+  "saturn": [
+    {
+      "symbol": "SUSDAT",
+      "chain": "Ethereum",
+      "apy": 12.63072,
+      "tvlUsd": 30096577
+    }
+  ],
+  "steakhouse-financial": [
+    {
+      "symbol": "HIGHYIELDTERMAUSD",
+      "chain": "Ethereum",
+      "apy": 10.63275,
+      "tvlUsd": 2244785
+    },
+    {
+      "symbol": "HIGHYIELDTURBO",
+      "chain": "Ethereum",
+      "apy": 2.26008,
+      "tvlUsd": 91877
+    },
+    {
+      "symbol": "HIGHYIELDTURBOAUSD",
+      "chain": "Ethereum",
+      "apy": 9.60212,
+      "tvlUsd": 87146
+    }
+  ],
+  "steer-protocol": [
+    {
+      "symbol": "WETH-ETH+",
+      "chain": "Ethereum",
+      "apy": 0.26,
+      "tvlUsd": 293880
+    },
+    {
+      "symbol": "OPEN-WETH",
+      "chain": "Ethereum",
+      "apy": 9.43,
+      "tvlUsd": 157419
+    },
+    {
+      "symbol": "USDM1-USDC",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 83557
+    }
+  ],
+  "swan-dao": [
+    {
+      "symbol": "SWANUSD",
+      "chain": "Ethereum",
+      "apy": 0.01255,
+      "tvlUsd": 8332017
+    },
+    {
+      "symbol": "WSTETH",
+      "chain": "Ethereum",
+      "apy": 0,
+      "tvlUsd": 686473
+    }
+  ],
+  "symbiotic": [
+    {
+      "symbol": "LBTC",
+      "chain": "Ethereum",
+      "apy": 2.43987,
+      "tvlUsd": 27078479
+    },
+    {
+      "symbol": "WSTETH",
+      "chain": "Ethereum",
+      "apy": 9.09628,
+      "tvlUsd": 8821756
+    },
+    {
+      "symbol": "WSTETH",
+      "chain": "Ethereum",
+      "apy": 0.61673,
+      "tvlUsd": 8236222
+    }
+  ],
+  "t3tris-finance": [
+    {
+      "symbol": "GAMIUSDC",
+      "chain": "Arbitrum",
+      "apy": 0,
+      "tvlUsd": 5996220
+    },
+    {
+      "symbol": "ELLENBTC",
+      "chain": "Arbitrum",
+      "apy": 0,
+      "tvlUsd": 3537712
+    },
+    {
+      "symbol": "DCYBTCY",
+      "chain": "Arbitrum",
+      "apy": 0,
+      "tvlUsd": 1036123
+    }
+  ],
+  "tori-finance": [
+    {
+      "symbol": "STRUSD",
+      "chain": "Ethereum",
+      "apy": 12.07513,
+      "tvlUsd": 55470281
+    }
+  ],
+  "tydro": [
+    {
+      "symbol": "USDE",
+      "chain": "Ink",
+      "apy": 0,
+      "tvlUsd": 429123715
+    },
+    {
+      "symbol": "USD₮0",
+      "chain": "Ink",
+      "apy": 3.19645,
+      "tvlUsd": 55338941
+    },
+    {
+      "symbol": "USDC",
+      "chain": "Ink",
+      "apy": 0.17263,
+      "tvlUsd": 36809322
+    }
+  ],
+  "upshift": [
+    {
+      "symbol": "EARNAUSD",
+      "chain": "Monad",
+      "apy": 6.95142,
+      "tvlUsd": 20966389
+    },
+    {
+      "symbol": "AGETH",
+      "chain": "Ethereum",
+      "apy": 0.2863,
+      "tvlUsd": 6371135
+    },
+    {
+      "symbol": "HGETH",
+      "chain": "Ethereum",
+      "apy": 9.31959,
+      "tvlUsd": 3479984
+    }
+  ],
+  "veda": [
+    {
+      "symbol": "SENTORABTC",
+      "chain": "Ink",
+      "apy": 0.92909,
+      "tvlUsd": 356028425
+    },
+    {
+      "symbol": "SENTORAUSDC",
+      "chain": "Ink",
+      "apy": 5.3478,
+      "tvlUsd": 188464561
+    },
+    {
+      "symbol": "LBTCV",
+      "chain": "Ethereum",
+      "apy": 2.46075,
+      "tvlUsd": 40398052
+    }
+  ],
+  "vesu": [
+    {
+      "symbol": "XSTRK",
+      "chain": "Starknet",
+      "apy": 0,
+      "tvlUsd": 3428469
+    },
+    {
+      "symbol": "WBTC",
+      "chain": "Starknet",
+      "apy": 1,
+      "tvlUsd": 1787508
+    },
+    {
+      "symbol": "SOLVBTC",
+      "chain": "Starknet",
+      "apy": 1,
+      "tvlUsd": 1009220
+    }
+  ],
+  "xrpl-dex": [
+    {
+      "symbol": "XRP-CRYPTO",
+      "chain": "XRPL",
+      "apy": 0.1473,
+      "tvlUsd": 4211831
+    },
+    {
+      "symbol": "XRP-RLUSD",
+      "chain": "XRPL",
+      "apy": 5.16768,
+      "tvlUsd": 3252965
+    },
+    {
+      "symbol": "XRP-WLBN",
+      "chain": "XRPL",
+      "apy": 0.44581,
+      "tvlUsd": 1071645
+    }
+  ],
+  "yuzu-money": [
+    {
+      "symbol": "SYZUSD",
+      "chain": "Plasma",
+      "apy": 8.45756,
+      "tvlUsd": 15865996
+    },
+    {
+      "symbol": "YZPP",
+      "chain": "Plasma",
+      "apy": 14.20037,
+      "tvlUsd": 6968465
+    },
+    {
+      "symbol": "YZSYRUP",
+      "chain": "Ethereum",
+      "apy": 9.9651,
+      "tvlUsd": 5946814
+    }
+  ]
+}

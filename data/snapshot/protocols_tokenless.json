@@ -1,0 +1,2197 @@
+[
+  {
+    "slug": "3f",
+    "name": "3F",
+    "category": "Leveraged Farming",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 40368186,
+    "change_7d": -0.0399,
+    "listed_at": "2026-05-25",
+    "fees30d": 6481.78,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "9summits",
+    "name": "9Summits",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Avalanche",
+      "Base",
+      "Unichain"
+    ],
+    "tvl_usd": 16040161,
+    "change_7d": -7.948,
+    "listed_at": "2025-05-20",
+    "fees30d": 0.3400000000000001,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "agni-finance",
+    "name": "Agni Finance",
+    "category": "Dexs",
+    "chains": [
+      "Mantle"
+    ],
+    "tvl_usd": 15126696,
+    "change_7d": -4.0995,
+    "listed_at": "2023-07-21",
+    "fees30d": 87679,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "agua",
+    "name": "Agua",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Ethereum",
+      "Monad"
+    ],
+    "tvl_usd": 20194381,
+    "change_7d": -4.984,
+    "listed_at": "2026-08-03",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "alphagrowth",
+    "name": "alphagrowth",
+    "category": "Risk Curators",
+    "chains": [
+      "Base",
+      "Unichain",
+      "Ethereum",
+      "Linea",
+      "Monad"
+    ],
+    "tvl_usd": 5798353,
+    "change_7d": -9.0719,
+    "listed_at": "2025-10-03",
+    "fees30d": 5988,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "anemoy-capital",
+    "name": "Anemoy Capital",
+    "category": "RWA",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Celo"
+    ],
+    "tvl_usd": 27927845,
+    "change_7d": -72.7093,
+    "listed_at": "2024-12-09",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "antarctic",
+    "name": "Antarctic",
+    "category": "Derivatives",
+    "chains": [
+      "Arbitrum"
+    ],
+    "tvl_usd": 8365056,
+    "change_7d": -4.5952,
+    "listed_at": "2025-11-20",
+    "fees30d": 5226502,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "anthias-labs",
+    "name": "Anthias Labs",
+    "category": "Risk Curators",
+    "chains": [
+      "Base"
+    ],
+    "tvl_usd": 7340723,
+    "change_7d": -9.861,
+    "listed_at": "2026-05-05",
+    "fees30d": 14307,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "armitage-by-wintermute",
+    "name": "Armitage by Wintermute",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 103480212,
+    "change_7d": 5.7711,
+    "listed_at": "2026-05-20",
+    "fees30d": 431945,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "august-digital",
+    "name": "August Digital",
+    "category": "Risk Curators",
+    "chains": [
+      "Monad",
+      "Ethereum"
+    ],
+    "tvl_usd": 22373995,
+    "change_7d": 77.9812,
+    "listed_at": "2026-09-02",
+    "fees30d": 116092,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "axis",
+    "name": "Axis",
+    "category": "Basis Trading",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 70145354,
+    "change_7d": 2.3316,
+    "listed_at": "2026-08-20",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "b14g",
+    "name": "b14g",
+    "category": "Restaking",
+    "chains": [
+      "Bitcoin",
+      "CORE",
+      "Babylon Genesis"
+    ],
+    "tvl_usd": 173941404,
+    "change_7d": -28.5327,
+    "listed_at": "2024-12-20",
+    "fees30d": 42990,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "bend",
+    "name": "BEND",
+    "category": "Lending",
+    "chains": [
+      "Berachain"
+    ],
+    "tvl_usd": 9018862,
+    "change_7d": -4.9551,
+    "listed_at": "2025-10-22",
+    "fees30d": 19330,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "binaryx-platform",
+    "name": "Binaryx Platform",
+    "category": "RWA",
+    "chains": [
+      "Polygon"
+    ],
+    "tvl_usd": 8993770,
+    "change_7d": 0.0032,
+    "listed_at": "2024-02-01",
+    "fees30d": 22471.53,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "bisonfi",
+    "name": "BisonFi",
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 20001683,
+    "change_7d": -3.095,
+    "listed_at": "2026-08-26",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "bitlayer-ybtc-family",
+    "name": "Bitlayer YBTC Family",
+    "category": "Anchor BTC",
+    "chains": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "tvl_usd": 27174703,
+    "change_7d": -10.4927,
+    "listed_at": "2024-11-21",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "bittensor-dtao",
+    "name": "Bittensor dTAO",
+    "category": "Dexs",
+    "chains": [
+      "Bittensor"
+    ],
+    "tvl_usd": 376026255,
+    "change_7d": -6.5592,
+    "listed_at": "2026-09-19",
+    "fees30d": null,
+    "flagged": {
+      "factor": 0.1,
+      "kind": "token-exists",
+      "reason": "Bittensor dTAO is a DEX for dTAO subnet tokens; TAO and dTAO subnet tokens already trade, so this is a venue for existing tokens, not a fresh launch.",
+      "source": "public fact: Bittensor TAO and dTAO subnet tokens trade; dTAO is the subnet-token market of Bittensor"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "block-analitica",
+    "name": "Block Analitica",
+    "category": "Risk Curators",
+    "chains": [
+      "Base",
+      "Ethereum",
+      "Arbitrum",
+      "Sonic"
+    ],
+    "tvl_usd": 7739360,
+    "change_7d": -10.154,
+    "listed_at": "2025-05-20",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "bouncebit-prime",
+    "name": "BounceBit Prime",
+    "category": "Basis Trading",
+    "chains": [
+      "Binance",
+      "Ethereum"
+    ],
+    "tvl_usd": 11443356,
+    "change_7d": 0.0165,
+    "listed_at": "2025-11-10",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "bulk",
+    "name": "BULK",
+    "category": "Derivatives",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 7473241,
+    "change_7d": 0.4638,
+    "listed_at": "2026-06-08",
+    "fees30d": 457290,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "byreal",
+    "name": "Byreal",
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 8878040,
+    "change_7d": -6.9178,
+    "listed_at": "2025-06-30",
+    "fees30d": 67457,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "chain-fusion",
+    "name": "Chain Fusion",
+    "category": "Decentralized BTC",
+    "chains": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "tvl_usd": 20121715,
+    "change_7d": -9.4223,
+    "listed_at": "2023-12-21",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "clearstar",
+    "name": "Clearstar",
+    "category": "Risk Curators",
+    "chains": [
+      "Flare",
+      "Base",
+      "Ethereum",
+      "Monad",
+      "Hyperliquid L1",
+      "Starknet",
+      "Katana",
+      "Arbitrum",
+      "Hemi",
+      "Unichain",
+      "Polygon"
+    ],
+    "tvl_usd": 161773491,
+    "change_7d": -10.0936,
+    "listed_at": "2025-05-20",
+    "fees30d": 402598,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "communityv3",
+    "name": "CommunityV3",
+    "category": "Dexs",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 17407286,
+    "change_7d": 18.2229,
+    "listed_at": "2026-10-19",
+    "fees30d": 1552720,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "current",
+    "name": "Current",
+    "category": "Lending",
+    "chains": [
+      "Sui"
+    ],
+    "tvl_usd": 49631964,
+    "change_7d": -7.8161,
+    "listed_at": "2026-03-31",
+    "fees30d": 274003,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "curvance",
+    "name": "Curvance",
+    "category": "Lending",
+    "chains": [
+      "Monad"
+    ],
+    "tvl_usd": 136345059,
+    "change_7d": 0.6775,
+    "listed_at": "2025-11-27",
+    "fees30d": 440095,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "d2-finance",
+    "name": "D2 Finance",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Hyperliquid L1",
+      "Arbitrum",
+      "Base",
+      "Ethereum",
+      "Robinhood Chain",
+      "Berachain",
+      "Optimism"
+    ],
+    "tvl_usd": 22590871,
+    "change_7d": -3.939,
+    "listed_at": "2024-07-05",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "damm-capital",
+    "name": "DAMM Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Arbitrum"
+    ],
+    "tvl_usd": 5816640,
+    "change_7d": -10.5582,
+    "listed_at": "2026-09-10",
+    "fees30d": 16849,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "decibel",
+    "name": "Decibel",
+    "category": "Derivatives",
+    "chains": [
+      "Aptos"
+    ],
+    "tvl_usd": 29253135,
+    "change_7d": 0.2216,
+    "listed_at": "2026-02-26",
+    "fees30d": 453322,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "defa-by-invoicemate",
+    "name": "Defa By InvoiceMate",
+    "category": "RWA",
+    "chains": [
+      "Stellar",
+      "ZIGChain",
+      "Starknet"
+    ],
+    "tvl_usd": 7188149,
+    "change_7d": -0.0025,
+    "listed_at": "2026-02-25",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "defindex",
+    "name": "DeFindex",
+    "category": "Yield Aggregator",
+    "chains": [
+      "Stellar"
+    ],
+    "tvl_usd": 18508985,
+    "change_7d": -1.637,
+    "listed_at": "2026-02-11",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "doppler-finance",
+    "name": "Doppler Finance",
+    "category": "CeDeFi",
+    "chains": [
+      "Ripple",
+      "Ethereum"
+    ],
+    "tvl_usd": 93316487,
+    "change_7d": -14.4873,
+    "listed_at": "2025-02-14",
+    "fees30d": 184630,
+    "flagged": {
+      "factor": 0.1,
+      "kind": "token-exists",
+      "reason": "Doppler Finance already has a token: XDP (CoinGecko doppler-finance) trades with a market cap in the prep DefiLlama record, so it is not a pre-token launch.",
+      "source": "prep protocols.json (DefiLlama /protocols, Dec 2026): gecko_id doppler-finance, symbol XDP, mcap ~$13.4M"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "drakewell",
+    "name": "Drakewell",
+    "category": "Basis Trading",
+    "chains": [
+      "Arbitrum",
+      "Ethereum",
+      "Aleo"
+    ],
+    "tvl_usd": 28230939,
+    "change_7d": 3.2554,
+    "listed_at": "2026-10-02",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "ember",
+    "name": "Ember",
+    "category": "RWA",
+    "chains": [
+      "Ethereum",
+      "Sui",
+      "Base",
+      "Pharos",
+      "Monad",
+      "Arbitrum"
+    ],
+    "tvl_usd": 90012351,
+    "change_7d": -5.9593,
+    "listed_at": "2025-09-17",
+    "fees30d": 741318,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "estate-protocol",
+    "name": "Estate Protocol",
+    "category": "RWA",
+    "chains": [
+      "Arbitrum"
+    ],
+    "tvl_usd": 13945568,
+    "change_7d": null,
+    "listed_at": "2024-10-09",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "fira",
+    "name": "Fira",
+    "category": "Lending",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 19999009,
+    "change_7d": 11.6361,
+    "listed_at": "2026-01-27",
+    "fees30d": 33579.05,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "firelight",
+    "name": "Firelight",
+    "category": "Insurance",
+    "chains": [
+      "Flare"
+    ],
+    "tvl_usd": 51272081,
+    "change_7d": -14.4069,
+    "listed_at": "2025-12-09",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "flowdesk",
+    "name": "Flowdesk",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 28044836,
+    "change_7d": -27.6485,
+    "listed_at": "2026-09-02",
+    "fees30d": 165989,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "flux-finance",
+    "name": "Flux Finance",
+    "category": "Lending",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 43614505,
+    "change_7d": -0.0568,
+    "listed_at": "2023-02-15",
+    "fees30d": 132784,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "fluxion-network",
+    "name": "Fluxion Network",
+    "category": "Dexs",
+    "chains": [
+      "Mantle"
+    ],
+    "tvl_usd": 7128833,
+    "change_7d": 2.0802,
+    "listed_at": "2026-01-03",
+    "fees30d": 99057,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "fstswap",
+    "name": "FstSwap",
+    "category": "Dexs",
+    "chains": [
+      "Binance"
+    ],
+    "tvl_usd": 11751516,
+    "change_7d": -7.0751,
+    "listed_at": "2022-09-20",
+    "fees30d": 23301,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "galaxy-curation",
+    "name": "Galaxy Curation",
+    "category": "Risk Curators",
+    "chains": [
+      "Arc",
+      "Ethereum",
+      "Base"
+    ],
+    "tvl_usd": 129994276,
+    "change_7d": 11.2334,
+    "listed_at": "2026-05-21",
+    "fees30d": 309389,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "gami-labs",
+    "name": "Gami Labs",
+    "category": "Risk Curators",
+    "chains": [
+      "Stellar",
+      "Ethereum",
+      "Base",
+      "Flare",
+      "Avalanche",
+      "Robinhood Chain",
+      "Hemi"
+    ],
+    "tvl_usd": 63109489,
+    "change_7d": 9.0271,
+    "listed_at": "2026-05-29",
+    "fees30d": 96288,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "gamma-research",
+    "name": "Gamma Research",
+    "category": "Risk Curators",
+    "chains": [
+      "Monad"
+    ],
+    "tvl_usd": 21709938,
+    "change_7d": 21.2903,
+    "listed_at": "2026-09-03",
+    "fees30d": 122467.19000000002,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "gauntlet",
+    "name": "Gauntlet",
+    "category": "Risk Curators",
+    "chains": [
+      "Base",
+      "Binance",
+      "Ethereum",
+      "Arbitrum",
+      "Stable",
+      "Morph",
+      "Solana",
+      "Hyperliquid L1",
+      "Polygon",
+      "Optimism",
+      "Unichain",
+      "Katana",
+      "Arc",
+      "Tempo"
+    ],
+    "tvl_usd": 1577685462,
+    "change_7d": 5.645,
+    "listed_at": "2025-05-20",
+    "fees30d": 3716914,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "goonfi",
+    "name": "GoonFi",
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 5227088,
+    "change_7d": -2.2019,
+    "listed_at": "2026-08-31",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "goose",
+    "name": "Goose",
+    "category": "CeDeFi",
+    "chains": [
+      "Binance",
+      "Op_Bnb",
+      "Arbitrum",
+      "Ethereum"
+    ],
+    "tvl_usd": 12798539,
+    "change_7d": 0.0103,
+    "listed_at": "2024-11-14",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "granite",
+    "name": "Granite",
+    "category": "Lending",
+    "chains": [
+      "Stacks"
+    ],
+    "tvl_usd": 6183687,
+    "change_7d": -4.2845,
+    "listed_at": "2025-06-04",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "growihf",
+    "name": "GrowiHF",
+    "category": "Yield",
+    "chains": [
+      "Hyperliquid L1",
+      "Hibachi"
+    ],
+    "tvl_usd": 12818453,
+    "change_7d": 0.9833,
+    "listed_at": "2025-03-10",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "hakutora",
+    "name": "Hakutora",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 16194180,
+    "change_7d": 2.6714,
+    "listed_at": "2025-05-20",
+    "fees30d": 44740,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "hertzflow",
+    "name": "HertzFlow",
+    "category": "Derivatives",
+    "chains": [
+      "Binance"
+    ],
+    "tvl_usd": 6937718,
+    "change_7d": 0.0088,
+    "listed_at": "2026-08-31",
+    "fees30d": 1621.9499999999998,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "hive-protocol",
+    "name": "Hive Protocol",
+    "category": "Chain",
+    "chains": [
+      "BSquared"
+    ],
+    "tvl_usd": 198776765,
+    "change_7d": -10.181,
+    "listed_at": "2024-05-03",
+    "fees30d": null,
+    "flagged": {
+      "factor": 0.25,
+      "kind": "not-a-launch-candidate",
+      "reason": "Category Chain: Hive is a base chain, not a DeFi app protocol; any native token would be a chain token, not an app launch.",
+      "source": "snapshot record: category Chain"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "hyperithm",
+    "name": "Hyperithm",
+    "category": "Risk Curators",
+    "chains": [
+      "Monad",
+      "Ethereum",
+      "Arbitrum",
+      "Plasma",
+      "Solana",
+      "Hyperliquid L1",
+      "Katana",
+      "Stable",
+      "XRPL EVM",
+      "Binance"
+    ],
+    "tvl_usd": 221638535,
+    "change_7d": -4.375,
+    "listed_at": "2025-05-20",
+    "fees30d": 377985,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "infinifi",
+    "name": "infiniFi",
+    "category": "Yield",
+    "chains": [
+      "Ethereum",
+      "Monad",
+      "Base"
+    ],
+    "tvl_usd": 70716524,
+    "change_7d": -3.2771,
+    "listed_at": "2025-05-28",
+    "fees30d": 418030,
+    "flagged": {
+      "factor": 0.1,
+      "kind": "token-exists",
+      "reason": "infiniFi already has a token: INFI (CoinGecko infinifi-token) trades with a market cap in the prep DefiLlama record.",
+      "source": "prep protocols.json (DefiLlama /protocols, Dec 2026): gecko_id infinifi-token, symbol INFI, mcap ~$0.8M"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "k3-capital",
+    "name": "K3 Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Monad",
+      "Ethereum",
+      "Optimism",
+      "Hyperliquid L1",
+      "Plasma",
+      "Arbitrum",
+      "Binance",
+      "Unichain",
+      "Avalanche"
+    ],
+    "tvl_usd": 207711162,
+    "change_7d": -8.9024,
+    "listed_at": "2025-05-20",
+    "fees30d": 182151,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "katana-pre-launch",
+    "name": "Katana Pre-Launch",
+    "category": "Farm",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 17633413,
+    "change_7d": -3.1255,
+    "listed_at": "2025-06-22",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "kava-mint",
+    "name": "Kava Mint",
+    "category": "CDP",
+    "chains": [
+      "Kava"
+    ],
+    "tvl_usd": 10497149,
+    "change_7d": -8.1034,
+    "listed_at": null,
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "keyrock",
+    "name": "Keyrock",
+    "category": "Risk Curators",
+    "chains": [
+      "Arc",
+      "Ethereum"
+    ],
+    "tvl_usd": 83070632,
+    "change_7d": -0.5971,
+    "listed_at": "2026-09-02",
+    "fees30d": 169850,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "lagoon",
+    "name": "Lagoon",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Ethereum",
+      "Arbitrum",
+      "Base",
+      "Binance",
+      "Avalanche",
+      "Plasma",
+      "Hyperliquid L1",
+      "TAC",
+      "Hemi",
+      "Linea",
+      "Rayls",
+      "Monad",
+      "Robinhood Chain",
+      "Optimism",
+      "Katana",
+      "Sonic",
+      "Mantle",
+      "Arc",
+      "Berachain",
+      "Flare",
+      "Polygon",
+      "Unichain",
+      "World Chain"
+    ],
+    "tvl_usd": 151263522,
+    "change_7d": -3.2955,
+    "listed_at": "2024-12-23",
+    "fees30d": 74453,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "lightning-network",
+    "name": "Lightning Network",
+    "category": "Payments",
+    "chains": [
+      "Bitcoin"
+    ],
+    "tvl_usd": 217862346,
+    "change_7d": -10.1445,
+    "listed_at": null,
+    "fees30d": null,
+    "flagged": {
+      "factor": 0.25,
+      "kind": "not-a-launch-candidate",
+      "reason": "The Lightning Network is Bitcoin's payment network, not a DeFi app protocol, and has no token by design; there is no app token to launch.",
+      "source": "public fact: Lightning Network is a Bitcoin Layer 2 payment network with no token"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "lofty",
+    "name": "Lofty",
+    "category": "RWA",
+    "chains": [
+      "Algorand"
+    ],
+    "tvl_usd": 101135900,
+    "change_7d": 0.025,
+    "listed_at": "2022-08-04",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "lulo",
+    "name": "Lulo",
+    "category": "Yield Aggregator",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 24457058,
+    "change_7d": -4.7863,
+    "listed_at": "2024-08-17",
+    "fees30d": 61596,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "makina",
+    "name": "Makina",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Ethereum",
+      "Base"
+    ],
+    "tvl_usd": 38711093,
+    "change_7d": -0.066,
+    "listed_at": "2025-11-05",
+    "fees30d": 210725,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "manifest-trade",
+    "name": "Manifest Trade",
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 9084105,
+    "change_7d": 73.6522,
+    "listed_at": "2024-11-13",
+    "fees30d": 25421,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "manta-cedefi",
+    "name": "Manta CeDeFi",
+    "category": "Basis Trading",
+    "chains": [
+      "Manta"
+    ],
+    "tvl_usd": 26526263,
+    "change_7d": -0.6679,
+    "listed_at": "2024-05-23",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "mev-capital",
+    "name": "MEV Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Hyperliquid L1",
+      "Base",
+      "Sui",
+      "Avalanche",
+      "Arbitrum",
+      "Unichain",
+      "Sonic",
+      "Polygon",
+      "Plume",
+      "Berachain",
+      "Binance"
+    ],
+    "tvl_usd": 8320641,
+    "change_7d": -11.6085,
+    "listed_at": "2025-05-20",
+    "fees30d": 16811,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "mezo-earn",
+    "name": "Mezo Earn",
+    "category": "Governance Incentives",
+    "chains": [
+      "Mezo"
+    ],
+    "tvl_usd": 53638061,
+    "change_7d": -12.2175,
+    "listed_at": "2026-05-12",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "mezzanine",
+    "name": "Mezzanine",
+    "category": "Yield",
+    "chains": [
+      "Ethereum",
+      "Solana"
+    ],
+    "tvl_usd": 5851280,
+    "change_7d": 18.5975,
+    "listed_at": "2026-10-27",
+    "fees30d": 75513,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "monarq",
+    "name": "Monarq",
+    "category": "Risk Curators",
+    "chains": [
+      "Flare"
+    ],
+    "tvl_usd": 5132234,
+    "change_7d": -18.5227,
+    "listed_at": "2026-09-08",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "monolith-market",
+    "name": "Monolith Market",
+    "category": "CDP",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 7156099,
+    "change_7d": 162.8578,
+    "listed_at": "2026-05-07",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "nemo-trading",
+    "name": "NEMO Trading",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 20088275,
+    "change_7d": -0.7307,
+    "listed_at": "2026-09-19",
+    "fees30d": 142020,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "neutral-trade",
+    "name": "Neutral Trade",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Solana",
+      "Robinhood Chain",
+      "Ethereum",
+      "Monad"
+    ],
+    "tvl_usd": 21380669,
+    "change_7d": -4.2692,
+    "listed_at": "2024-12-23",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "noble",
+    "name": "Noble",
+    "category": "Chain",
+    "chains": [
+      "Noble"
+    ],
+    "tvl_usd": 83040073,
+    "change_7d": -5.2314,
+    "listed_at": null,
+    "fees30d": 244.36999999999998,
+    "flagged": {
+      "factor": 0.25,
+      "kind": "not-a-launch-candidate",
+      "reason": "Category Chain: Noble is a base chain for stablecoin issuance, not a DeFi app protocol; any native token would be a chain token, not an app launch.",
+      "source": "snapshot record: category Chain"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "nonce-capital",
+    "name": "Nonce Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Optimism"
+    ],
+    "tvl_usd": 513783671,
+    "change_7d": -9.7377,
+    "listed_at": "2026-09-30",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "noon",
+    "name": "Noon",
+    "category": "Yield",
+    "chains": [
+      "Ethereum",
+      "Sophon",
+      "zkSync Era",
+      "TAC"
+    ],
+    "tvl_usd": 38329220,
+    "change_7d": 1.1384,
+    "listed_at": "2025-02-03",
+    "fees30d": 271937,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "nucleus",
+    "name": "Nucleus",
+    "category": "Yield Aggregator",
+    "chains": [
+      "Plume Mainnet",
+      "Ethereum",
+      "Arbitrum",
+      "Swellchain"
+    ],
+    "tvl_usd": 5007171,
+    "change_7d": -24.2361,
+    "listed_at": "2024-12-11",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "nuva",
+    "name": "NUVA",
+    "category": "Yield",
+    "chains": [
+      "Provenance",
+      "Ethereum"
+    ],
+    "tvl_usd": 15864571,
+    "change_7d": 160.8009,
+    "listed_at": "2026-07-07",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "onre",
+    "name": "OnRe",
+    "category": "RWA",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 308882355,
+    "change_7d": 0.1082,
+    "listed_at": "2025-07-14",
+    "fees30d": 2400422,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "opentrade",
+    "name": "OpenTrade",
+    "category": "RWA",
+    "chains": [
+      "Avalanche",
+      "Ethereum",
+      "Plume Mainnet"
+    ],
+    "tvl_usd": 241501527,
+    "change_7d": -1.642,
+    "listed_at": "2024-12-06",
+    "fees30d": 1377121,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "origami-finance",
+    "name": "Origami Finance",
+    "category": "Leveraged Farming",
+    "chains": [
+      "Ethereum",
+      "Plasma",
+      "Berachain"
+    ],
+    "tvl_usd": 28834258,
+    "change_7d": -27.5934,
+    "listed_at": "2024-05-13",
+    "fees30d": 17882.11,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "paimon",
+    "name": "Paimon",
+    "category": "RWA",
+    "chains": [
+      "Binance"
+    ],
+    "tvl_usd": 14099539,
+    "change_7d": 0.0075,
+    "listed_at": "2026-02-17",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "pangolins",
+    "name": "Pangolins",
+    "category": "Risk Curators",
+    "chains": [
+      "Base",
+      "Binance"
+    ],
+    "tvl_usd": 8184353,
+    "change_7d": -3.0776,
+    "listed_at": "2026-09-04",
+    "fees30d": 24236,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "plasma-one",
+    "name": "Plasma One",
+    "category": "Crypto Card Issuer",
+    "chains": [
+      "Plasma"
+    ],
+    "tvl_usd": 31926318,
+    "change_7d": 0.202,
+    "listed_at": null,
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "plasma-saving-vaults",
+    "name": "Plasma Saving Vaults",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Plasma"
+    ],
+    "tvl_usd": 31744697,
+    "change_7d": 0.2368,
+    "listed_at": "2025-09-26",
+    "fees30d": 97572,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "plume-vaults",
+    "name": "Plume Vaults",
+    "category": "RWA",
+    "chains": [
+      "Ethereum",
+      "Plume Mainnet",
+      "Solana",
+      "Binance",
+      "Avalanche"
+    ],
+    "tvl_usd": 211537977,
+    "change_7d": -3.081,
+    "listed_at": "2024-10-26",
+    "fees30d": 1052945,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "predict-fun",
+    "name": "Predict Fun",
+    "category": "Prediction Market",
+    "chains": [
+      "Binance",
+      "Blast"
+    ],
+    "tvl_usd": 10662527,
+    "change_7d": 9.4025,
+    "listed_at": "2024-09-10",
+    "fees30d": 5733090,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "project-0",
+    "name": "Project 0",
+    "category": "Lending",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 48867055,
+    "change_7d": -9.8516,
+    "listed_at": "2025-12-24",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "project-x",
+    "name": "Project X",
+    "category": "Dexs",
+    "chains": [
+      "Hyperliquid L1"
+    ],
+    "tvl_usd": 34354598,
+    "change_7d": -2.4436,
+    "listed_at": "2025-07-16",
+    "fees30d": 1980827,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "qearn",
+    "name": "Qearn",
+    "category": "Staking Pool",
+    "chains": [
+      "Qubic"
+    ],
+    "tvl_usd": 10991952,
+    "change_7d": -8.5249,
+    "listed_at": "2025-03-20",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "r25",
+    "name": "R25",
+    "category": "RWA",
+    "chains": [
+      "Pharos",
+      "Sui"
+    ],
+    "tvl_usd": 198206607,
+    "change_7d": 0.2987,
+    "listed_at": "2026-04-29",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "re7-labs",
+    "name": "Re7 Labs",
+    "category": "Risk Curators",
+    "chains": [
+      "World Chain",
+      "Ethereum",
+      "Starknet",
+      "Avalanche",
+      "Optimism",
+      "Base",
+      "Plume Mainnet",
+      "Linea",
+      "Binance",
+      "Sonic",
+      "Unichain",
+      "TAC",
+      "BOB",
+      "Berachain",
+      "Arc",
+      "Polygon",
+      "Plasma"
+    ],
+    "tvl_usd": 46889655,
+    "change_7d": -13.9104,
+    "listed_at": "2025-05-20",
+    "fees30d": 60934,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "reti-pooling",
+    "name": "Reti Pooling",
+    "category": "Staking Pool",
+    "chains": [
+      "Algorand"
+    ],
+    "tvl_usd": 65254391,
+    "change_7d": -10.6865,
+    "listed_at": "2025-01-24",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "rif-on-chain",
+    "name": "RIF ON CHAIN",
+    "category": "Dual-Token Stablecoin",
+    "chains": [
+      "RSK"
+    ],
+    "tvl_usd": 16676100,
+    "change_7d": -9.7195,
+    "listed_at": "2024-01-12",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "risex",
+    "name": "RISEx",
+    "category": "Derivatives",
+    "chains": [
+      "RISE"
+    ],
+    "tvl_usd": 21553525,
+    "change_7d": -2.5101,
+    "listed_at": "2026-05-06",
+    "fees30d": 406765,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "rockawayx",
+    "name": "RockawayX",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Solana",
+      "Pharos",
+      "Monad",
+      "Sei",
+      "Base",
+      "Binance",
+      "Citrea",
+      "Etherlink",
+      "Plume Mainnet"
+    ],
+    "tvl_usd": 292506628,
+    "change_7d": -2.5459,
+    "listed_at": "2026-03-26",
+    "fees30d": 855075,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "rocksolid-network",
+    "name": "RockSolid Network",
+    "category": "Yield",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 18161180,
+    "change_7d": -14.49,
+    "listed_at": "2025-11-05",
+    "fees30d": 25491,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "saturn",
+    "name": "Saturn",
+    "category": "Stablecoin Wrapper",
+    "chains": [
+      "Ethereum",
+      "Monad",
+      "Binance"
+    ],
+    "tvl_usd": 154313682,
+    "change_7d": -0.7486,
+    "listed_at": "2026-04-09",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "set-protocol",
+    "name": "Set Protocol",
+    "category": "Indexes",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 10110428,
+    "change_7d": -12.6978,
+    "listed_at": null,
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "sharpbyte-capital",
+    "name": "SharpByte Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Monad",
+      "Ethereum",
+      "Fluent"
+    ],
+    "tvl_usd": 10649873,
+    "change_7d": -8.0812,
+    "listed_at": "2026-09-03",
+    "fees30d": 53194,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "shift-defi",
+    "name": "Shift DeFi",
+    "category": "Yield",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 47599147,
+    "change_7d": 4448.4747,
+    "listed_at": "2026-09-30",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "snuggle",
+    "name": "Snuggle",
+    "category": "Liquidity Manager",
+    "chains": [
+      "Robinhood Chain",
+      "Base",
+      "Arbitrum"
+    ],
+    "tvl_usd": 10681820,
+    "change_7d": -2.7551,
+    "listed_at": "2026-02-14",
+    "fees30d": 956663,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "stablehodl",
+    "name": "StableHodl",
+    "category": "Yield",
+    "chains": [
+      "Polygon",
+      "Ethereum",
+      "Binance",
+      "HeLa"
+    ],
+    "tvl_usd": 6358544,
+    "change_7d": 0.0056,
+    "listed_at": "2025-06-23",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "steakhouse-financial",
+    "name": "Steakhouse Financial",
+    "category": "Risk Curators",
+    "chains": [
+      "Base",
+      "Ethereum",
+      "Robinhood Chain",
+      "Arbitrum",
+      "Solana",
+      "Monad",
+      "Arc",
+      "Katana",
+      "Polygon",
+      "Unichain",
+      "Corn"
+    ],
+    "tvl_usd": 2753981495,
+    "change_7d": -2.1935,
+    "listed_at": "2025-05-20",
+    "fees30d": 7955292,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "steer-protocol",
+    "name": "Steer Protocol",
+    "category": "Liquidity Manager",
+    "chains": [
+      "Binance",
+      "Katana",
+      "Base",
+      "Flare",
+      "Ethereum",
+      "Bittensor EVM",
+      "Polygon",
+      "Manta",
+      "Nibiru",
+      "Robinhood Chain",
+      "Avalanche",
+      "Metis",
+      "Mode",
+      "Arbitrum",
+      "Linea",
+      "Hyperliquid L1",
+      "Sonic",
+      "Zircuit",
+      "Sei",
+      "Optimism",
+      "Celo",
+      "Scroll",
+      "RSK",
+      "Berachain",
+      "X Layer",
+      "Mantle",
+      "Telos",
+      "Fantom",
+      "Filecoin",
+      "Unichain",
+      "ApeChain",
+      "Taiko",
+      "zkLink",
+      "Evmos",
+      "ThunderCore",
+      "Kava",
+      "Polygon zkEVM",
+      "Astar",
+      "Blast",
+      "Moonbeam",
+      "ZetaChain",
+      "Hemi",
+      "Saga",
+      "Ronin",
+      "Soneium"
+    ],
+    "tvl_usd": 13740727,
+    "change_7d": -7.725,
+    "listed_at": "2023-05-30",
+    "fees30d": 17133.19,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "stellar-amm",
+    "name": "Stellar AMM",
+    "category": "Dexs",
+    "chains": [
+      "Stellar"
+    ],
+    "tvl_usd": 7656553,
+    "change_7d": -4.4823,
+    "listed_at": "2026-05-18",
+    "fees30d": 30700,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "stellar-dex",
+    "name": "Stellar DEX",
+    "category": "Dexs",
+    "chains": [
+      "Stellar"
+    ],
+    "tvl_usd": 13370320,
+    "change_7d": -4.1027,
+    "listed_at": "2025-06-04",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "subfrost",
+    "name": "SUBFROST",
+    "category": "Decentralized BTC",
+    "chains": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "tvl_usd": 7781298,
+    "change_7d": -9.3921,
+    "listed_at": "2026-07-29",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "superearn",
+    "name": "SuperEarn",
+    "category": "Yield",
+    "chains": [
+      "Klaytn"
+    ],
+    "tvl_usd": 9764948,
+    "change_7d": 5.3326,
+    "listed_at": "2025-12-30",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "swan-dao",
+    "name": "Swan DAO",
+    "category": "CDP",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 6142072,
+    "change_7d": null,
+    "listed_at": "2026-11-12",
+    "fees30d": 19748,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "sygnum-fiusd-liquidity-fund",
+    "name": "Sygnum FIUSD Liquidity Fund",
+    "category": "RWA",
+    "chains": [
+      "zkSync Era"
+    ],
+    "tvl_usd": 14194453,
+    "change_7d": 0.0759,
+    "listed_at": "2024-09-25",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "symbiotic",
+    "name": "Symbiotic",
+    "category": "Collateral Markets",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 253923299,
+    "change_7d": -12.0318,
+    "listed_at": "2024-06-11",
+    "fees30d": 160163,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "syntetika",
+    "name": "Syntetika",
+    "category": "Risk Curators",
+    "chains": [
+      "Base"
+    ],
+    "tvl_usd": 14612979,
+    "change_7d": -9.956,
+    "listed_at": "2026-08-19",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "syntropia",
+    "name": "Syntropia",
+    "category": "Yield Aggregator",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 13588961,
+    "change_7d": -0.0228,
+    "listed_at": "2025-10-15",
+    "fees30d": 85172,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "t3tris-finance",
+    "name": "T3tris Finance",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Arbitrum",
+      "Robinhood Chain"
+    ],
+    "tvl_usd": 13863510,
+    "change_7d": 6.7145,
+    "listed_at": "2026-06-25",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "tau-labs",
+    "name": "TAU Labs",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Flow",
+      "Plasma"
+    ],
+    "tvl_usd": 10548591,
+    "change_7d": -10.0236,
+    "listed_at": "2025-12-17",
+    "fees30d": 5984,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "temple",
+    "name": "Temple",
+    "category": "Dexs",
+    "chains": [
+      "Canton"
+    ],
+    "tvl_usd": 6296885,
+    "change_7d": -5.3161,
+    "listed_at": "2026-08-11",
+    "fees30d": 180170,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "tessera-v",
+    "name": "Tessera V",
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "tvl_usd": 11128196,
+    "change_7d": -3.7732,
+    "listed_at": "2026-08-29",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "tori-finance",
+    "name": "Tori Finance",
+    "category": "Basis Trading",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 77392441,
+    "change_7d": 4.6366,
+    "listed_at": "2026-06-24",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "tulipa-capital",
+    "name": "Tulipa Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Berachain",
+      "Avalanche",
+      "BOB",
+      "Binance",
+      "Monad",
+      "TAC"
+    ],
+    "tvl_usd": 52404471,
+    "change_7d": -9.3511,
+    "listed_at": "2025-05-20",
+    "fees30d": 317.7,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "tydro",
+    "name": "Tydro",
+    "category": "Lending",
+    "chains": [
+      "Ink"
+    ],
+    "tvl_usd": 111314194,
+    "change_7d": -4.8885,
+    "listed_at": "2025-10-16",
+    "fees30d": 954169,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "upshift",
+    "name": "Upshift",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Ethereum",
+      "Stellar",
+      "Flare",
+      "Monad",
+      "Hyperliquid L1",
+      "Avalanche",
+      "Solana",
+      "Fluent",
+      "Base",
+      "Citrea",
+      "Sui",
+      "Plasma",
+      "Binance",
+      "Mezo",
+      "Ink"
+    ],
+    "tvl_usd": 499083733,
+    "change_7d": 8.3117,
+    "listed_at": "2024-12-04",
+    "fees30d": 2593336,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "usdd",
+    "name": "USDD",
+    "category": "CDP",
+    "chains": [
+      "Tron",
+      "Ethereum",
+      "Binance"
+    ],
+    "tvl_usd": 1055793606,
+    "change_7d": -2.8062,
+    "listed_at": "2025-03-13",
+    "fees30d": 161204,
+    "flagged": {
+      "factor": 0.1,
+      "kind": "token-exists",
+      "reason": "USDD is a stablecoin whose token already trades publicly (TRON TRC-20 and other chains); the snapshot record carries no gecko_id, but the token exists.",
+      "source": "public fact: USDD stablecoin token trades on TRON and centralized exchanges; DefiLlama record carries no gecko_id"
+    },
+    "parent_token": null
+  },
+  {
+    "slug": "valos",
+    "name": "Valos",
+    "category": "RWA",
+    "chains": [
+      "Monad"
+    ],
+    "tvl_usd": 106328133,
+    "change_7d": 0.1453,
+    "listed_at": "2026-07-24",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "veda",
+    "name": "Veda",
+    "category": "Onchain Capital Allocator",
+    "chains": [
+      "Ink",
+      "Ethereum",
+      "Optimism",
+      "Monad",
+      "Plasma",
+      "Hyperliquid L1",
+      "Arbitrum",
+      "Base",
+      "Berachain",
+      "Sonic",
+      "Binance",
+      "BOB",
+      "Scroll"
+    ],
+    "tvl_usd": 1563415482,
+    "change_7d": -8.2898,
+    "listed_at": "2025-02-20",
+    "fees30d": 4647255,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "vena-finance",
+    "name": "Vena Finance",
+    "category": "Lending",
+    "chains": [
+      "Fluent"
+    ],
+    "tvl_usd": 9223143,
+    "change_7d": 0.3217,
+    "listed_at": "2026-05-20",
+    "fees30d": 7864.329999999999,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "vesu",
+    "name": "Vesu",
+    "category": "Lending",
+    "chains": [
+      "Starknet"
+    ],
+    "tvl_usd": 8910633,
+    "change_7d": -10.4678,
+    "listed_at": "2024-07-12",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "vishwa",
+    "name": "Vishwa",
+    "category": "Anchor BTC",
+    "chains": [
+      "Bitcoin",
+      "Sui"
+    ],
+    "tvl_usd": 45307916,
+    "change_7d": -10.645,
+    "listed_at": "2025-09-22",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "waterline",
+    "name": "Waterline",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum"
+    ],
+    "tvl_usd": 22598710,
+    "change_7d": 5.0287,
+    "listed_at": "2026-09-03",
+    "fees30d": 135496,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "xrpl-dex",
+    "name": "XRPL DEX",
+    "category": "Dexs",
+    "chains": [
+      "Ripple"
+    ],
+    "tvl_usd": 27708356,
+    "change_7d": -12.4626,
+    "listed_at": "2024-07-25",
+    "fees30d": 59969,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "y10k-capital",
+    "name": "Y10K Capital",
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Monad",
+      "Sei"
+    ],
+    "tvl_usd": 28339301,
+    "change_7d": -2.411,
+    "listed_at": "2026-07-15",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "yieldfi",
+    "name": "YieldFi",
+    "category": "Yield Aggregator",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Arbitrum",
+      "Plume Mainnet",
+      "Sonic",
+      "Binance",
+      "Optimism",
+      "Plasma",
+      "Katana",
+      "TAC",
+      "Saga",
+      "Avalanche",
+      "Linea"
+    ],
+    "tvl_usd": 10760030,
+    "change_7d": -3.4931,
+    "listed_at": "2025-01-06",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "yuzu-money",
+    "name": "Yuzu Money",
+    "category": "Yield",
+    "chains": [
+      "Plasma",
+      "Monad",
+      "Ethereum"
+    ],
+    "tvl_usd": 57346091,
+    "change_7d": -9.0455,
+    "listed_at": "2025-11-14",
+    "fees30d": 377709,
+    "flagged": null,
+    "parent_token": null
+  },
+  {
+    "slug": "zoo-finance",
+    "name": "Zoo Finance",
+    "category": "Yield",
+    "chains": [
+      "Binance",
+      "Story",
+      "Sei",
+      "Arbitrum",
+      "Base",
+      "Berachain"
+    ],
+    "tvl_usd": 24557589,
+    "change_7d": -13.1939,
+    "listed_at": "2025-02-10",
+    "fees30d": null,
+    "flagged": null,
+    "parent_token": null
+  }
+]

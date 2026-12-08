@@ -1,0 +1,330 @@
+{
+  "model_version": "shadowfdv-1",
+  "snapshot_as_of": "2026-11-14",
+  "snapshot_source": "DefiLlama https://api.llama.fi/protocols, fetched 2026-11-14T01:18:33.201Z",
+  "snapshot_sha256": "42a71213519479f3a180cc5010cbbf6bd18a2447fa0ad29e4c5122b6c9184393",
+  "sources": {
+    "protocols": {
+      "endpoint": "https://api.llama.fi/protocols",
+      "fetched": "2026-12-08T18:59:59.916Z"
+    },
+    "fees": {
+      "endpoint": "https://api.llama.fi/overview/fees",
+      "fetched": "2026-12-08T19:00:09.561Z"
+    },
+    "pools": {
+      "endpoint": "https://yields.llama.fi/pools",
+      "fetched": "2026-12-08T19:00:25.884Z"
+    },
+    "raises": {
+      "endpoint": "https://api.llama.fi/raises",
+      "status": "unavailable (HTTP 402, paid plan)"
+    }
+  },
+  "funnel": {
+    "scanned": 758,
+    "pretoken": 342,
+    "gate1_category": 241,
+    "gate2_token": 308,
+    "gate3_parent_or_name": 78,
+    "gate4_tvl": 0,
+    "gate5_curated": 5,
+    "gate_pass": 126,
+    "watchlist": 40,
+    "early_selected": 93,
+    "board_rows": 133
+  },
+  "raises_note": "DefiLlama /raises unavailable: endpoint returns HTTP 402 (paid plan) since Dec 2026; TGE readiness renormalizes without the VC signal.",
+  "top15_audit": [
+    {
+      "rank": 1,
+      "slug": "steakhouse-financial",
+      "name": "Steakhouse Financial",
+      "category": "Risk Curators",
+      "tvl_usd": 2753981495,
+      "implied_value_usd": 863616838,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 2,
+      "slug": "veda",
+      "name": "Veda",
+      "category": "Onchain Capital Allocator",
+      "tvl_usd": 1563415482,
+      "implied_value_usd": 484179868,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 3,
+      "slug": "gauntlet",
+      "name": "Gauntlet",
+      "category": "Risk Curators",
+      "tvl_usd": 1577685462,
+      "implied_value_usd": 437616171,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 4,
+      "slug": "upshift",
+      "name": "Upshift",
+      "category": "Onchain Capital Allocator",
+      "tvl_usd": 499083733,
+      "implied_value_usd": 210533587,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 5,
+      "slug": "predict-fun",
+      "name": "Predict Fun",
+      "category": "Prediction Market",
+      "tvl_usd": 10662527,
+      "implied_value_usd": 96605245,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 6,
+      "slug": "rockawayx",
+      "name": "RockawayX",
+      "category": "Risk Curators",
+      "tvl_usd": 292506628,
+      "implied_value_usd": 88022891,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 7,
+      "slug": "antarctic",
+      "name": "Antarctic",
+      "category": "Derivatives",
+      "tvl_usd": 8365056,
+      "implied_value_usd": 86649671,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 8,
+      "slug": "onre",
+      "name": "OnRe",
+      "category": "RWA",
+      "tvl_usd": 308882355,
+      "implied_value_usd": 76430526,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 9,
+      "slug": "nonce-capital",
+      "name": "Nonce Capital",
+      "category": "Risk Curators",
+      "tvl_usd": 513783671,
+      "implied_value_usd": 73541892,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 10,
+      "slug": "opentrade",
+      "name": "OpenTrade",
+      "category": "RWA",
+      "tvl_usd": 241501527,
+      "implied_value_usd": 51072759,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 11,
+      "slug": "hyperithm",
+      "name": "Hyperithm",
+      "category": "Risk Curators",
+      "tvl_usd": 221638535,
+      "implied_value_usd": 49383524,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 12,
+      "slug": "r25",
+      "name": "R25",
+      "category": "RWA",
+      "tvl_usd": 198206607,
+      "implied_value_usd": 49151005,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 13,
+      "slug": "tori-finance",
+      "name": "Tori Finance",
+      "category": "Basis Trading",
+      "tvl_usd": 77392441,
+      "implied_value_usd": 48561822,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 14,
+      "slug": "project-x",
+      "name": "Project X",
+      "category": "Dexs",
+      "tvl_usd": 34354598,
+      "implied_value_usd": 45217025,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "rank": 15,
+      "slug": "clearstar",
+      "name": "Clearstar",
+      "category": "Risk Curators",
+      "tvl_usd": 161773491,
+      "implied_value_usd": 44932202,
+      "prep_gecko_id": null,
+      "prep_symbol": "-",
+      "prep_parent": "None",
+      "checks": {
+        "snapshot_no_token": true,
+        "prep_no_token": true,
+        "no_parent": true,
+        "category_ok": true,
+        "name_ok": true
+      },
+      "verdict": "PASS"
+    }
+  ],
+  "top15_audit_note": "Manual verification 2026-12-09: each top-15 protocol checked against the sealed snapshot (no mcap/gecko_id/symbol) and the prep DefiLlama /protocols record (no gecko_id/symbol/mcap, no parentProtocol), plus name and category checks. All 15 passed; no flagged row appears in the top 15.",
+  "notes": [
+    "Peer multiples use mcap (market cap), not FDV: DefiLlama publishes mcap, and the dashboard labels them honestly.",
+    "VC backing is omitted from TGE readiness: the raises endpoint is paywalled, so weights renormalize over age, velocity and revenue."
+  ]
+}
