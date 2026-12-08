@@ -38,7 +38,6 @@ const meta = readJson(join(snapDir, 'snapshot_meta.json')) as Record<string, unk
 const funnel = meta.funnel as Record<string, number>;
 const funnelNum = (key: string): number => funnel[key] ?? 0;
 const tokenless = readJson(join(snapDir, 'protocols_tokenless.json')) as Array<Record<string, unknown>>;
-const feesIndex = readJson(join(snapDir, 'fees_index.json')) as Record<string, number>;
 const poolsIndex = readJson(join(snapDir, 'yield_pools_trimmed.json')) as Record<string, unknown>;
 const peers = readJson(join(snapDir, 'peer_benchmarks.json')) as Record<string, unknown>;
 
@@ -56,7 +55,12 @@ check(
   tokenless.every((r) => typeof r.slug === 'string' && typeof r.name === 'string' && typeof r.tvl_usd === 'number'),
   'every row has slug, name, tvl_usd',
 );
-check('fees-index-subset', Object.keys(feesIndex).every((s) => tokenless.some((r) => r.slug === s)), `${Object.keys(feesIndex).length} fee rows, all in the tokenless universe`);
+// 30d fees ride on each universe row (number or null), not in a separate index file.
+check(
+  'tokenless-fees-field',
+  tokenless.every((r) => r.fees30d === null || (typeof r.fees30d === 'number' && Number.isFinite(r.fees30d) && (r.fees30d as number) > 0)),
+  `${tokenless.filter((r) => typeof r.fees30d === 'number').length} of ${tokenless.length} rows carry 30d fees`,
+);
 check('pools-index-subset', Object.keys(poolsIndex).every((s) => tokenless.some((r) => r.slug === s)), `${Object.keys(poolsIndex).length} pool rows, all in the tokenless universe`);
 check(
   'pools-top3',
@@ -65,13 +69,12 @@ check(
 );
 check('peers-global', typeof peers.global === 'object' && peers.global !== null, 'global benchmark present');
 const totalBytes =
-  ['protocols_tokenless.json', 'peer_benchmarks.json', 'fees_index.json', 'yield_pools_trimmed.json', 'snapshot_meta.json', 'parent_index.json', 'peer_fees.json']
+  ['protocols_tokenless.json', 'peer_benchmarks.json', 'yield_pools_trimmed.json', 'snapshot_meta.json']
     .map((f) => (existsSync(join(snapDir, f)) ? readFileSync(join(snapDir, f)).length : 0))
     .reduce((a, b) => a + b, 0);
 check('snapshot-size', totalBytes < 300_000, `data/snapshot/ totals ${totalBytes} bytes (< 300 KB)`);
-const peerFees = existsSync(join(snapDir, 'peer_fees.json'))
-  ? (readJson(join(snapDir, 'peer_fees.json')) as Record<string, number>)
-  : {};
+// Tokenized peers' 30d fees ride in peer_benchmarks.json under peer_fees_30d.
+const peerFees = (peers.peer_fees_30d ?? {}) as Record<string, unknown>;
 check(
   'peer-fees',
   Object.keys(peerFees).length > 0 && Object.values(peerFees).every((v) => typeof v === 'number' && v > 0),

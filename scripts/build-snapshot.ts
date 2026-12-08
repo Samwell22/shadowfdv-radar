@@ -176,7 +176,7 @@ async function main(): Promise<void> {
     }
   }
 
-  const enrichment: Enrichment = { fees30d, pools: poolsBySlug, flags, prepBySlug, tokenless: new Set(), peerFees30d: new Map() };
+  const enrichment: Enrichment = { fees30d, pools: poolsBySlug, flags, prepBySlug, universe: [], peerFees30d: new Map() };
   const funnel = auditTokenlessFunnel(snapshot.protocols, enrichment);
 
   const index = new Map(snapshot.protocols.map((p) => [p.slug, p]));
@@ -191,7 +191,6 @@ async function main(): Promise<void> {
     .slice(0, EARLY_ROWS);
   for (const p of early) chosen.set(p.slug, p);
   const universe = [...chosen.values()].sort((a, b) => (a.slug < b.slug ? -1 : 1));
-  for (const p of universe) enrichment.tokenless.add(p.slug);
 
   const benchmarks = buildPeerBenchmarks(snapshot, fees30d);
   const snapshotOut = join(outDir, 'snapshot');
@@ -211,28 +210,24 @@ async function main(): Promise<void> {
   }));
   writeFileSync(join(snapshotOut, 'protocols_tokenless.json'), `${JSON.stringify(tokenless, null, 2)}\n`);
 
-  const peerJson: Record<string, unknown> = { global: benchmarkToJson(benchmarks.global), by_category: {}, by_group: {} };
-  for (const [k, v] of benchmarks.byCategory) (peerJson.by_category as Record<string, unknown>)[k] = benchmarkToJson(v);
-  for (const [k, v] of benchmarks.byGroup) (peerJson.by_group as Record<string, unknown>)[k] = benchmarkToJson(v);
-  writeFileSync(join(snapshotOut, 'peer_benchmarks.json'), `${JSON.stringify(peerJson, null, 2)}\n`);
-
-  const feesIndex: Record<string, number> = {};
-  for (const p of universe) {
-    const f = fees30d.get(p.slug);
-    if (f !== undefined) feesIndex[p.slug] = f;
-  }
-  writeFileSync(join(snapshotOut, 'fees_index.json'), `${JSON.stringify(feesIndex, null, 2)}\n`);
-
   // 30d fees for tokenized peers (mcap present in the snapshot): the engine needs these
-  // for the peer mcap/fees multiples in the detail view. The fees index stays trimmed to
-  // ranked protocols; this file carries only the peers, a few KB.
+  // for the peer mcap/fees multiples in the detail view. They ride in peer_benchmarks.json
+  // next to the quartiles built from them — no separate peer-fees file is shipped.
   const peerFees: Record<string, number> = {};
   for (const p of snapshot.protocols) {
     if (p.mcap_usd === null) continue;
     const f = fees30d.get(p.slug);
     if (f !== undefined) peerFees[p.slug] = f;
   }
-  writeFileSync(join(snapshotOut, 'peer_fees.json'), `${JSON.stringify(peerFees, null, 2)}\n`);
+  const peerJson: Record<string, unknown> = {
+    global: benchmarkToJson(benchmarks.global),
+    by_category: {},
+    by_group: {},
+    peer_fees_30d: peerFees,
+  };
+  for (const [k, v] of benchmarks.byCategory) (peerJson.by_category as Record<string, unknown>)[k] = benchmarkToJson(v);
+  for (const [k, v] of benchmarks.byGroup) (peerJson.by_group as Record<string, unknown>)[k] = benchmarkToJson(v);
+  writeFileSync(join(snapshotOut, 'peer_benchmarks.json'), `${JSON.stringify(peerJson, null, 2)}\n`);
 
   const poolsIndex: Record<string, TopPool[]> = {};
   for (const p of universe) {
@@ -241,35 +236,11 @@ async function main(): Promise<void> {
   }
   writeFileSync(join(snapshotOut, 'yield_pools_trimmed.json'), `${JSON.stringify(poolsIndex, null, 2)}\n`);
 
-  // The parent index: every snapshot protocol with a parentProtocol record, trimmed to the
-  // parent slug plus whether the parent's token status resolves from the prep file. The
-  // parent entity itself is not carried in /protocols, so most parents stay unresolvable
-  // (parent_tokenized null) — the filter excludes any sub-product regardless, and records
-  // the reason. This is what makes gate 3 live at runtime without shipping 9.8 MB.
-  const parentIndex: Record<string, { parent_slug: string; parent_resolved: boolean; parent_gecko_id: string | null; parent_symbol: string | null; parent_mcap: number | null }> = {};
-  for (const p of snapshot.protocols) {
-    const prep = prepBySlug.get(p.slug);
-    if (prep === undefined) continue;
-    if (prep.parent !== null) {
-      parentIndex[p.slug] = {
-        parent_slug: prep.parent.name,
-        parent_resolved: true,
-        parent_gecko_id: prep.parent.gecko_id,
-        parent_symbol: prep.parent.symbol,
-        parent_mcap: prep.parent.mcap,
-      };
-    } else if (prep.parentSlug !== null) {
-      const resolved = prepBySlug.get(prep.parentSlug);
-      parentIndex[p.slug] = {
-        parent_slug: prep.parentSlug,
-        parent_resolved: resolved !== undefined,
-        parent_gecko_id: resolved?.gecko_id ?? null,
-        parent_symbol: resolved?.symbol ?? null,
-        parent_mcap: resolved?.mcap ?? null,
-      };
-    }
-  }
-  writeFileSync(join(snapshotOut, 'parent_index.json'), `${JSON.stringify(parentIndex, null, 2)}\n`);
+  // No parent index is shipped: gate 3 runs here, at prep time, over the full prep
+  // /protocols file (prepBySlug above). The runtime never sees parent records — it takes
+  // the gated universe from protocols_tokenless.json and re-validates each row against
+  // the sealed snapshot instead. Shipping the trimmed parent index used to cost 2,480
+  // generated lines for a check the runtime no longer performs.
 
   let raisesNote = 'DefiLlama /raises unavailable: endpoint returns HTTP 402 (paid plan) since Dec 2026; TGE readiness renormalizes without the VC signal.';
   try {
@@ -333,8 +304,8 @@ async function main(): Promise<void> {
   process.stdout.write(
     `build-snapshot: snapshot ${snapshot.as_of}, ${funnel.scanned} protocols, ${funnel.pretoken} pre-token, ${funnel.gate_pass} pass all gates\n` +
       `build-snapshot: universe ${universe.length} rows (${snapshot.watchlist.length} watchlist + ${early.length} early), ` +
-      `fees for ${Object.keys(feesIndex).length}, pools for ${Object.keys(poolsIndex).length}, peer fees for ${Object.keys(peerFees).length}\n` +
-      `build-snapshot: wrote ${snapshotOut}/ (protocols_tokenless, peer_benchmarks, fees_index, yield_pools_trimmed, snapshot_meta)\n`,
+      `fees for ${tokenless.filter((r) => r.fees30d !== null).length}, pools for ${Object.keys(poolsIndex).length}, peer fees for ${Object.keys(peerFees).length}\n` +
+      `build-snapshot: wrote ${snapshotOut}/ (protocols_tokenless, peer_benchmarks, yield_pools_trimmed, snapshot_meta)\n`,
   );
 }
 
