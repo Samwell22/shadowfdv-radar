@@ -9,7 +9,7 @@ function enrichment(overrides: Partial<Enrichment> = {}): Enrichment {
     pools: new Map(),
     flags: new Map(),
     prepBySlug: new Map(),
-    tokenless: new Set(),
+    universe: [],
     peerFees30d: new Map(),
     ...overrides,
   };
