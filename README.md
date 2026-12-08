@@ -43,7 +43,7 @@ ShadowFDV is an offline token-launch radar for the make.fun `token-radar-01` bou
 | Pass all gates | 126 |
 | Board rows (40 watchlist + 93 early, below the $50M floor) | 133 |
 
-Prep enrichment (built 2026-12-08 from DefiLlama public endpoints, stored trimmed under `data/snapshot/`, 148 KB total): `/protocols` (9,207 records), `/overview/fees` (3,432 protocols, 30d fees), `/yields/pools` (15,353 pools). `raises` is unavailable: the endpoint returns HTTP 402 (paid plan). See `data/snapshot/snapshot_meta.json` for sources, fetch dates, the full funnel, and the top-15 audit.
+Prep enrichment (built 2026-12-08 from DefiLlama public endpoints, stored trimmed under `data/snapshot/`, 87 KB total): `/protocols` (9,207 records), `/overview/fees` (3,432 protocols, 30d fees), `/yields/pools` (15,353 pools). `raises` is unavailable: the endpoint returns HTTP 402 (paid plan). The bundle holds four files: `protocols_tokenless.json` (the 133-row gated universe, each row carrying its 30d fees), `peer_benchmarks.json` (peer quartiles plus tokenized peers' 30d fees), `yield_pools_trimmed.json` (top pools per row), and `snapshot_meta.json` (sources, fetch dates, the full funnel, and the top-15 audit). See `data/snapshot/snapshot_meta.json` for the full funnel and audit.
 
 ## Methodology in brief
 
@@ -68,7 +68,7 @@ shadowfdv-radar/
 │   ├── compositeRanker.ts   # board assembly, Radar Score, presets, saturation
 │   └── farmingPlaybook.ts   # category-driven 6-step farm plans
 ├── data/
-│   ├── snapshot/            # trimmed offline bundle (fees, peer fees, pools, benchmarks, meta)
+│   ├── snapshot/            # trimmed offline bundle (universe + fees, benchmarks + peer fees, pools, meta)
 │   └── curated/             # curated flags + per-category farming playbooks
 ├── scripts/
 │   ├── build-snapshot.ts    # prep-time: fetch DefiLlama -> clean -> write data/snapshot/

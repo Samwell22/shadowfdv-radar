@@ -1,11 +1,17 @@
 // ShadowFDV — Token Launch Radar (token-radar-01).
 //
 // The program reads the sealed snapshot from /input/snapshot.json (or --input <file|dir>),
-// merges the repo-local prep enrichment from data/snapshot/ and data/curated/ (graceful
-// fallback when a file is missing — the snapshot alone still scores), scores every
+// merges the repo-local prep enrichment from data/snapshot/ and data/curated/, scores every
 // pre-token protocol with the engine in lib/, and writes the ranked board to
 // /output/board.json, the dashboard's data to /output/data.js, a deterministic
 // /output/manifest.json, and /output/dossier.json with the vendored make.fun library.
+//
+// The ranked universe is the prep-gated list in data/snapshot/protocols_tokenless.json
+// (watchlist + early rows that passed all five gates at prep time); the runtime only
+// re-validates each row against the sealed snapshot (see resolveUniverse in
+// lib/compositeRanker.ts) and reads the prep-time funnel from snapshot_meta.json.
+// 30d fees ride on each universe row; tokenized peers' 30d fees ride in
+// peer_benchmarks.json under peer_fees_30d. Nothing is fetched at runtime.
 //
 // The dashboard is a static page, no framework and no network: dashboard/index.html,
 // dashboard/app.css and dashboard/app.js read /output/data.js. Runs are deterministic:
@@ -20,7 +26,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseSnapshot } from './lib/snapshotLoader.ts';
 import { buildBoard, boardIssue } from './lib/compositeRanker.ts';
-import type { Enrichment, FlagInfo, PrepProtocol, RadarData, ScoredRow, TopPool } from './lib/types.ts';
+import type { Enrichment, FlagInfo, FunnelSummary, RadarData, ScoredRow, TopPool, UniverseRow } from './lib/types.ts';
 import type { Benchmark, Benchmarks, Quartiles } from './lib/types.ts';
 import { buildDossier } from './vendor/makefun-board.ts';
 
@@ -83,9 +89,8 @@ function benchmarkOrNull(value: unknown): Benchmark | null {
 
 /**
  * Load the precomputed peer benchmarks (data/snapshot/peer_benchmarks.json, built at prep
- * time from the full fees file — the fees index ships trimmed to ranked protocols only,
- * so the runtime cannot rebuild peer fee multiples from it). Returns null when the file
- * is missing or malformed, and the engine falls back to rebuilding from the snapshot.
+ * time from the full fees file). Returns null when the file is missing or malformed, and
+ * the engine falls back to rebuilding from the snapshot.
  */
 function loadBenchmarks(): Benchmarks | null {
   const raw = readJsonOrNull(join(here, 'data', 'snapshot', 'peer_benchmarks.json'));
@@ -111,20 +116,36 @@ function loadBenchmarks(): Benchmarks | null {
 }
 
 /**
- * Merge the repo-local prep enrichment. Every file is optional: a missing fees index means
- * TVL-only valuations, missing pools mean no pool rows, missing flags mean no credibility
- * adjustments, and a missing prep index means the parent gate falls back to the snapshot.
+ * Merge the repo-local prep enrichment. The universe (with each row's 30d fees) and the
+ * tokenized peers' 30d fees are required files — without them the board cannot be built,
+ * so a missing or malformed file is fatal. Yield pools and credibility flags stay
+ * optional: missing pools mean no pool rows, missing flags mean no credibility
+ * adjustments. The parent gate ran at prep time, so no parent index is loaded here.
  */
 function loadEnrichment(): Enrichment {
   const snapDir = join(here, 'data', 'snapshot');
   const curatedDir = join(here, 'data', 'curated');
 
+  const tokenlessRaw = readJsonOrNull(join(snapDir, 'protocols_tokenless.json'));
+  if (!Array.isArray(tokenlessRaw) || tokenlessRaw.length === 0) {
+    process.stderr.write('shadowfdv: data/snapshot/protocols_tokenless.json is missing or empty: run scripts/build-snapshot.ts first\n');
+    process.exit(2);
+  }
+  const universe: UniverseRow[] = [];
   const fees30d = new Map<string, number>();
-  const feesRaw = readJsonOrNull(join(snapDir, 'fees_index.json'));
-  if (feesRaw !== null && typeof feesRaw === 'object' && !Array.isArray(feesRaw)) {
-    for (const [slug, value] of Object.entries(feesRaw as Record<string, unknown>)) {
-      if (typeof value === 'number' && Number.isFinite(value) && value > 0) fees30d.set(slug, value);
+  for (const row of tokenlessRaw) {
+    if (typeof row !== 'object' || row === null) {
+      process.stderr.write('shadowfdv: data/snapshot/protocols_tokenless.json has a row that is not an object\n');
+      process.exit(2);
     }
+    const r = row as Record<string, unknown>;
+    if (typeof r.slug !== 'string' || typeof r.tvl_usd !== 'number' || !Number.isFinite(r.tvl_usd)) {
+      process.stderr.write('shadowfdv: data/snapshot/protocols_tokenless.json has a row without a slug or TVL\n');
+      process.exit(2);
+    }
+    const fees = typeof r.fees30d === 'number' && Number.isFinite(r.fees30d) ? r.fees30d : null;
+    universe.push({ slug: r.slug, tvl_usd: r.tvl_usd, fees30d: fees });
+    if (fees !== null && fees > 0) fees30d.set(r.slug, fees);
   }
 
   const pools = new Map<string, TopPool[]>();
@@ -140,11 +161,17 @@ function loadEnrichment(): Enrichment {
     }
   }
 
+  // 30d fees for tokenized peers (mcap present in the snapshot): the engine needs these
+  // for the peer mcap/fees multiples in the detail view. They ride in peer_benchmarks.json
+  // under peer_fees_30d, next to the quartiles built from them.
   const peerFees30d = new Map<string, number>();
-  const peerFeesRaw = readJsonOrNull(join(snapDir, 'peer_fees.json'));
-  if (peerFeesRaw !== null && typeof peerFeesRaw === 'object' && !Array.isArray(peerFeesRaw)) {
-    for (const [slug, value] of Object.entries(peerFeesRaw as Record<string, unknown>)) {
-      if (typeof value === 'number' && Number.isFinite(value) && value > 0) peerFees30d.set(slug, value);
+  const benchmarksRaw = readJsonOrNull(join(snapDir, 'peer_benchmarks.json'));
+  if (benchmarksRaw !== null && typeof benchmarksRaw === 'object' && !Array.isArray(benchmarksRaw)) {
+    const peerFees = (benchmarksRaw as Record<string, unknown>).peer_fees_30d;
+    if (typeof peerFees === 'object' && peerFees !== null && !Array.isArray(peerFees)) {
+      for (const [slug, value] of Object.entries(peerFees as Record<string, unknown>)) {
+        if (typeof value === 'number' && Number.isFinite(value) && value > 0) peerFees30d.set(slug, value);
+      }
     }
   }
 
@@ -167,43 +194,34 @@ function loadEnrichment(): Enrichment {
     }
   }
 
-  const prepBySlug = new Map<string, PrepProtocol>();
-  const parentRaw = readJsonOrNull(join(snapDir, 'parent_index.json'));
-  if (parentRaw !== null && typeof parentRaw === 'object' && !Array.isArray(parentRaw)) {
-    for (const [slug, value] of Object.entries(parentRaw as Record<string, unknown>)) {
-      if (typeof value !== 'object' || value === null) continue;
-      const v = value as Record<string, unknown>;
-      if (typeof v.parent_slug !== 'string') continue;
-      const resolved = v.parent_resolved === true;
-      prepBySlug.set(slug, {
-        slug,
-        gecko_id: null,
-        symbol: null,
-        mcap: null,
-        parent: resolved
-          ? {
-              name: v.parent_slug,
-              gecko_id: typeof v.parent_gecko_id === 'string' ? v.parent_gecko_id : null,
-              symbol: typeof v.parent_symbol === 'string' ? v.parent_symbol : null,
-              mcap: typeof v.parent_mcap === 'number' ? v.parent_mcap : null,
-            }
-          : null,
-        parentSlug: resolved ? null : v.parent_slug,
-      });
-    }
+  return { fees30d, pools, flags, prepBySlug: new Map(), universe, peerFees30d };
+}
+
+/** The prep-time funnel audit out of snapshot_meta.json (required: it is the only record of gates 3 and 5, which ran at prep time). */
+function loadFunnel(): FunnelSummary {
+  const raw = readJsonOrNull(join(here, 'data', 'snapshot', 'snapshot_meta.json'));
+  if (raw === null || typeof raw !== 'object' || Array.isArray(raw)) {
+    process.stderr.write('shadowfdv: data/snapshot/snapshot_meta.json is missing or malformed: run scripts/build-snapshot.ts first\n');
+    process.exit(2);
   }
-  const tokenlessRaw = readJsonOrNull(join(snapDir, 'protocols_tokenless.json'));
-  const tokenless = new Set<string>();
-  if (Array.isArray(tokenlessRaw)) {
-    for (const row of tokenlessRaw) {
-      if (typeof row === 'object' && row !== null && typeof (row as Record<string, unknown>).slug === 'string') {
-        tokenless.add((row as Record<string, unknown>).slug as string);
-      }
-    }
+  const funnel = (raw as Record<string, unknown>).funnel;
+  if (typeof funnel !== 'object' || funnel === null || Array.isArray(funnel)) {
+    process.stderr.write('shadowfdv: data/snapshot/snapshot_meta.json has no funnel\n');
+    process.exit(2);
   }
-  // The prep index is the trimmed parent_index.json (a few KB); the parent gate reads it,
-  // and a missing file means the parent gate falls back to snapshot-only verdicts.
-  return { fees30d, pools, flags, prepBySlug, tokenless, peerFees30d };
+  const f = funnel as Record<string, unknown>;
+  const nums = ['scanned', 'pretoken', 'gate_pass', 'watchlist', 'board_rows'].map((k) => f[k]);
+  if (nums.some((n) => typeof n !== 'number' || !Number.isFinite(n))) {
+    process.stderr.write('shadowfdv: data/snapshot/snapshot_meta.json funnel is incomplete\n');
+    process.exit(2);
+  }
+  return {
+    scanned: f.scanned as number,
+    pretoken: f.pretoken as number,
+    gate_pass: f.gate_pass as number,
+    watchlist: f.watchlist as number,
+    board: f.board_rows as number,
+  };
 }
 
 /** A compact data.js: the dashboard's whole dataset as one script, no fetch and no network. */
@@ -252,7 +270,8 @@ if (!existsSync(screenshotsDir) || readdirSync(screenshotsDir).filter((n) => !n.
 
 const enrichment = loadEnrichment();
 const benchmarks = loadBenchmarks();
-const { board, radar } = buildBoard(snapshot, enrichment, benchmarks);
+const funnel = loadFunnel();
+const { board, radar } = buildBoard(snapshot, enrichment, benchmarks, funnel);
 const issue = boardIssue(board, snapshot);
 if (issue !== null) {
   process.stderr.write(`shadowfdv: the model wrote a board the gate refuses: ${issue}\n`);

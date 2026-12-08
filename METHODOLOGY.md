@@ -1,8 +1,20 @@
 # ShadowFDV — Methodology
 
 Model version `shadowfdv-1`. All primary inputs come from the sealed snapshot (`as_of`
-2026-11-14, 758 protocols, TVL >= $5M); prep data (30d fees, yield pools, parent index)
-is a secondary signal with a graceful fallback. Nothing is fetched at runtime.
+2026-11-14, 758 protocols, TVL >= $5M); prep data (30d fees folded into each universe
+row, yield pools, peer benchmarks) is a secondary signal. Nothing is fetched at runtime.
+
+**Prep / runtime split.** The five gates run at prep time (`scripts/build-snapshot.ts`)
+over the full DefiLlama `/protocols` file; the gated universe is written to
+`data/snapshot/protocols_tokenless.json` and the funnel to `snapshot_meta.json`. At
+runtime `main.ts` takes that universe as given and only re-validates each row against
+the sealed snapshot — slug exists, TVL matches, no token record (gate 2), plus gates 1
+and 4 from snapshot figures for non-watchlist rows (see `resolveUniverse` in
+`lib/compositeRanker.ts`). Gates 3 and 5 cannot run at runtime: their inputs (parent
+records, the full protocol list) live only in the prep files. The generated per-file
+indexes the bundle used to ship (`fees_index.json`, `parent_index.json`,
+`peer_fees.json`) were removed: fees ride on each universe row, tokenized peers' fees
+ride in `peer_benchmarks.json` under `peer_fees_30d`, and no parent index is shipped.
 
 ## 1. The tokenless filter (5 gates)
 
