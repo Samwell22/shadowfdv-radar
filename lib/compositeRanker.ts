@@ -6,11 +6,11 @@
 // flagged watchlist rows keep their row with a 0.1x / 0.25x credibility factor and the
 // unadjusted value shown beside it; Radar Score weights always renormalize to sum 1.
 import { ageDays, ageMonths } from './snapshotLoader.ts';
-import { applyTokenlessGates, auditTokenlessFunnel } from './tokenlessFilter.ts';
+import { EXCLUDED_CATEGORIES, MIN_TVL_USD, auditTokenlessFunnel, recordsNoToken } from './tokenlessFilter.ts';
 import { buildPeerBenchmarks, estimateLaunchValue, medianOf, resolveBenchmark } from './peerValuation.ts';
 import { computeTgeReadiness } from './tgeReadiness.ts';
 import { buildFarmSteps } from './farmingPlaybook.ts';
-import type { Benchmarks, Enrichment, PeerComparator, RadarData, ScoredRow, Snapshot, SnapshotProtocol } from './types.ts';
+import type { Benchmarks, Enrichment, FunnelSummary, PeerComparator, RadarData, ScoredRow, Snapshot, SnapshotProtocol } from './types.ts';
 
 /** The model's version label: the dashboard names it and the README quotes it. */
 export const MODEL_VERSION = 'shadowfdv-1';
@@ -109,20 +109,42 @@ export function boardIssue(board: ScoredRow[], snapshot: Snapshot): string | nul
   return null;
 }
 
-/** The protocols the board ranks: every watchlist slug, plus the top early ones by TVL. */
-function selectBoardUniverse(snapshot: Snapshot, enrichment: Enrichment): SnapshotProtocol[] {
+/**
+ * The board's universe out of the prep-gated list (enrichment.universe, the slugs of
+ * data/snapshot/protocols_tokenless.json, in file order), resolved against the sealed
+ * snapshot. Every row is validated against the snapshot, and a mismatch is fatal — the
+ * prep bundle must agree with the sealed input: the slug must exist, its TVL must match
+ * the file, and its token record must be empty (gate 2). Non-watchlist rows are also
+ * re-checked against gates 1 (category) and 4 (TVL floor) from snapshot figures; watchlist
+ * rows are exempt from those two, exactly as before — a watchlist slug stays on the board
+ * and is flagged instead of dropped (see METHODOLOGY.md, "Watchlist flags"). Gates 3
+ * (parent inheritance) and 5 (curated exclusions) ran at prep time and are not re-run
+ * here: their inputs live only in the prep files.
+ */
+function resolveUniverse(snapshot: Snapshot, enrichment: Enrichment): SnapshotProtocol[] {
   const index = new Map(snapshot.protocols.map((p) => [p.slug, p]));
-  const chosen = new Map<string, SnapshotProtocol>();
-  for (const slug of snapshot.watchlist) {
-    const p = index.get(slug);
-    if (p !== undefined) chosen.set(slug, p);
+  const watchlist = new Set(snapshot.watchlist);
+  const universe: SnapshotProtocol[] = [];
+  for (const row of enrichment.universe) {
+    const p = index.get(row.slug);
+    if (p === undefined) throw new Error(`universe slug ${row.slug} is not in the sealed snapshot`);
+    if (p.tvl_usd !== row.tvl_usd) {
+      throw new Error(`universe slug ${row.slug} TVL $${p.tvl_usd} does not match the prep bundle ($${row.tvl_usd})`);
+    }
+    if (!recordsNoToken(p)) {
+      throw new Error(`universe slug ${row.slug} records a token in the sealed snapshot (gate 2)`);
+    }
+    if (!watchlist.has(row.slug)) {
+      if (p.category === null || EXCLUDED_CATEGORIES.has(p.category)) {
+        throw new Error(`universe slug ${row.slug} fails gate 1 (category ${p.category ?? 'null'})`);
+      }
+      if (p.tvl_usd < MIN_TVL_USD) {
+        throw new Error(`universe slug ${row.slug} fails gate 4 (TVL $${p.tvl_usd})`);
+      }
+    }
+    universe.push(p);
   }
-  const early = snapshot.protocols
-    .filter((p) => !chosen.has(p.slug) && applyTokenlessGates(p, enrichment).pass && p.tvl_usd < snapshot.floor_usd)
-    .sort((a, b) => b.tvl_usd - a.tvl_usd || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0))
-    .slice(0, EARLY_ROWS);
-  for (const p of early) chosen.set(p.slug, p);
-  return [...chosen.values()];
+  return universe;
 }
 
 /**
@@ -131,15 +153,21 @@ function selectBoardUniverse(snapshot: Snapshot, enrichment: Enrichment): Snapsh
  * When precomputed benchmarks are given (data/snapshot/peer_benchmarks.json, built from
  * the full fees file at prep time), they are used; otherwise the benchmarks are rebuilt
  * from the snapshot and the fees index, which degrades fees multiples to null.
+ * When a precomputed funnel is given (snapshot_meta.json, written at prep time), it is
+ * reported as-is; otherwise it is recomputed with the prep-time filter, which needs the
+ * prep index the runtime does not carry.
  */
 export function buildBoard(
   snapshot: Snapshot,
   enrichment: Enrichment,
   precomputedBenchmarks: Benchmarks | null = null,
+  precomputedFunnel: FunnelSummary | null = null,
 ): { board: ScoredRow[]; radar: RadarData; benchmarks: Benchmarks } {
   const benchmarks = precomputedBenchmarks ?? buildPeerBenchmarks(snapshot, enrichment.fees30d);
-  const universe = selectBoardUniverse(snapshot, enrichment);
-  const funnel = auditTokenlessFunnel(snapshot.protocols, enrichment);
+  const universe = resolveUniverse(snapshot, enrichment);
+  const funnel =
+    precomputedFunnel ??
+    auditTokenlessFunnel(snapshot.protocols, enrichment);
 
   const categoryTvl = new Map<string, number>();
   const categoryTvls = new Map<string, number[]>();

@@ -7,6 +7,18 @@
 // this is also exactly the house watchlist's rule. Clamp/fallback bounds: a protocol missing
 // from the prep index skips the parent check (snapshot-only verdict); every gate failure
 // names its gate and reason so the funnel audit can count it.
+//
+// PREP / RUNTIME SPLIT: this filter runs at PREP time only, in scripts/build-snapshot.ts,
+// over the full DefiLlama /protocols file. It writes the gated universe to
+// data/snapshot/protocols_tokenless.json and the funnel to snapshot_meta.json. At runtime
+// main.ts takes that universe as given and only re-checks what the sealed snapshot can
+// prove per row (slug exists, TVL matches, no token record — gates 1, 2 and 4 from snapshot
+// figures; see resolveUniverse in lib/compositeRanker.ts). Gates 3 (parent inheritance)
+// and 5 (curated exclusions) cannot run at runtime — the parent records and the full
+// protocol list live only in the prep files — so they are prep-time gates, audited by
+// scripts/verify-snapshot.ts against snapshot_meta.json. The generated per-file indexes
+// this used to ship were removed: fees ride on each universe row, peer fees ride in
+// peer_benchmarks.json, and the parent index is not shipped at all.
 import type { Enrichment, PrepProtocol, SnapshotProtocol } from './types.ts';
 
 /** Categories that are not DeFi app protocols: exchanges, bridges, staking products, chains. */

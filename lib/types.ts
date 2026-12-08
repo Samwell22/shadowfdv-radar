@@ -52,15 +52,37 @@ export interface TopPool {
   tvlUsd: number;
 }
 
-/** Everything main.ts merges from data/snapshot/ and data/curated/, keyed by slug. */
+/** Everything main.ts merges from data/snapshot/ and data/curated/, keyed by slug.
+ * The ranked universe comes from data/snapshot/protocols_tokenless.json — the prep-time
+ * gated list (watchlist + early rows that passed all five gates) — not from re-running
+ * the gates at runtime. prepBySlug is prep-time only (build-snapshot.ts builds it from
+ * the full DefiLlama /protocols file); the runtime leaves it empty because gates 3
+ * (parent inheritance) and 5 (curated exclusions) already ran at prep time. */
 export interface Enrichment {
   fees30d: Map<string, number>;
   pools: Map<string, TopPool[]>;
   flags: Map<string, FlagInfo>;
   prepBySlug: Map<string, PrepProtocol>;
-  tokenless: Set<string>;
+  /** The prep-gated universe, in protocols_tokenless.json file order. */
+  universe: UniverseRow[];
   /** 30d fees for tokenized peers (used only for peer mcap/fees multiples). */
   peerFees30d: Map<string, number>;
+}
+
+/** One row of the prep-gated universe (data/snapshot/protocols_tokenless.json). */
+export interface UniverseRow {
+  slug: string;
+  tvl_usd: number;
+  fees30d: number | null;
+}
+
+/** The funnel audit as recorded in snapshot_meta.json at prep time. */
+export interface FunnelSummary {
+  scanned: number;
+  pretoken: number;
+  gate_pass: number;
+  watchlist: number;
+  board: number;
 }
 
 /** Winsorized peer quartiles for one multiple, plus how the benchmark was resolved. */
